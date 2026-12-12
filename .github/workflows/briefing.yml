@@ -25,9 +25,11 @@ jobs:
         id: bjdate
         run: echo "today=$(TZ=Asia/Shanghai date +%F)" >> "$GITHUB_OUTPUT"
 
+      # 仅恢复：标记的保存改由推送成功后的显式 save 步骤完成。
+      # actions/cache 的 post 步骤在 job 失败时会被跳过，会导致"今日已推送"标记永远写不进缓存。
       - name: 查今日已推送标记（命中则跳过，防双重推送）
         id: sent
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: output/sent_marker
           key: briefing-sent-${{ steps.bjdate.outputs.today }}
@@ -62,6 +64,15 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python scripts/run_all.py
 
+      # 推送成功（run_all.py 写出 output/sent_marker）后才保存标记，
+      # 显式 save 不受后续步骤成败影响，避免两个触发源同日重复推送。
+      - name: 保存今日已推送标记（供同日其他触发源跳过）
+        if: ${{ steps.sent.outputs.cache-hit != 'true' && hashFiles('output/sent_marker') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: output/sent_marker
+          key: briefing-sent-${{ steps.bjdate.outputs.today }}
+
       - name: 保存今日 ETF 份额快照（供次日计算份额变化）
         if: ${{ steps.sent.outputs.cache-hit != 'true' && hashFiles('output/etf_shares.json') != '' }}
         uses: actions/cache/save@v4
@@ -70,18 +81,29 @@ jobs:
           key: etf-shares-${{ steps.bjdate.outputs.today }}-${{ github.run_id }}
 
       # 数据沉淀：当日 data.json 归档到 data 分支（文件按日期命名，可回溯趋势）
+      # 独立克隆 data 分支操作：主工作区的 output/etf_shares.json 已被改写，
+      # 直接 checkout 会被 git 以"local changes would be overwritten"拒绝；
+      # 旧的 --orphan 兜底会提交出与远端无关的 root commit，push 恒被 non-fast-forward 拒绝。
       - name: 归档当日数据到 data 分支
         if: steps.sent.outputs.cache-hit != 'true'
+        continue-on-error: true
         env:
           TODAY: ${{ steps.bjdate.outputs.today }}
+          ARCHIVE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
           if [ ! -f data.json ]; then echo "data.json 不存在，跳过归档"; exit 0; fi
-          git config user.name "ashare-archive-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git fetch origin data 2>/dev/null && git checkout -B data origin/data || git checkout --orphan data
-          git rm -r --cached . -q 2>/dev/null || true
-          mkdir -p data
-          cp data.json "data/${TODAY}.json"
-          git add data
-          git commit -m "data: ${TODAY} 收盘数据归档" 2>/dev/null || echo "无变更"
-          git push origin data
+          rm -rf .git-data
+          if ! git clone --quiet --depth 1 --branch data "$ARCHIVE_URL" .git-data; then
+            echo "data 分支不存在，初始化新分支"
+            git clone --quiet --depth 1 "$ARCHIVE_URL" .git-data
+            git -C .git-data checkout --orphan data
+            git -C .git-data rm -rf . -q || true
+          fi
+          git -C .git-data config user.name "ashare-archive-bot"
+          git -C .git-data config user.email "actions@users.noreply.github.com"
+          mkdir -p .git-data/data
+          cp data.json ".git-data/data/${TODAY}.json"
+          git -C .git-data add data
+          git -C .git-data commit -m "data: ${TODAY} 收盘数据归档" || echo "无变更"
+          git -C .git-data push origin data
+          rm -rf .git-data
