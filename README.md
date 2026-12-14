@@ -32,7 +32,7 @@ output/etf_shares.json           ETF 份额快照（Actions Cache 跨日传递�
 | `FEISHU_WEBHOOK` | 是 | 飞书群机器人 Webhook 地址 |
 | `LLM_API_KEY` | 否 | OpenAI 兼容接口密钥；缺省时使用模板简报 |
 | `LLM_BASE_URL` | 否 | 默认 `https://open.bigmodel.cn/api/paas/v4` |
-| `LLM_MODEL` | 否 | 默认 `glm-5.3-flash` |
+| `LLM_MODEL` | 否 | 默认 `glm-4.7-flash`；付费模型欠费（1113）时自动切换到免费模型 |
 
 `GITHUB_TOKEN` 由 Actions 自动提供，需要 workflow 的 `permissions: contents: write`（已配置）。
 
