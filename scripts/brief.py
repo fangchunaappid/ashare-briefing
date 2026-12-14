@@ -68,15 +68,17 @@ def llm_chat(messages):
         "temperature": 0.3,
         "reasoning_effort": "low",
     }
-    delays = (10, 30)
+    delays = (10, 30, 60)
     last = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             response = requests.post(base + "/chat/completions", json=body, timeout=300, headers={
                 "Authorization": "Bearer " + api_key, "Content-Type": "application/json"})
             if response.status_code == 400:
                 # 个别兼容网关不认 reasoning_effort，去掉后重试
                 body.pop("reasoning_effort", None)
+            if response.status_code != 200:
+                print("[LLM] HTTP %d：%s" % (response.status_code, response.text[:300]))
             response.raise_for_status()
             payload = response.json()
             return payload["choices"][0]["message"]["content"].strip()
