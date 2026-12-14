@@ -9,6 +9,10 @@ on:
         description: "忽略当日已推送标记（会再发一条，仅供测试）"
         type: boolean
         default: false
+      dry_run:
+        description: "只采集和生成，不发飞书、不归档（用于验证模型与数据）"
+        type: boolean
+        default: false
 
 concurrency:
   group: ashare-briefing
@@ -40,7 +44,7 @@ jobs:
       - name: 已推送则跳过
         id: check
         run: |
-          if [ -f output/sent_marker ] && [ "${{ github.event.inputs.force }}" != "true" ]; then
+          if [ -f output/sent_marker ] && [ "${{ github.event.inputs.force }}" != "true" ] && [ "${{ github.event.inputs.dry_run }}" != "true" ]; then
             echo "今日已推送（$(cat output/sent_marker)），跳过。"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
@@ -74,7 +78,7 @@ jobs:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/run.py
+        run: python scripts/run.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
 
       - name: 保存 ETF 份额快照
         if: always() && steps.check.outputs.skip != 'true'
