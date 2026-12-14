@@ -11,7 +11,9 @@ import requests
 TZ = timezone(timedelta(hours=8))
 MAX_ITEMS = 30
 DEFAULT_BASE = "https://open.bigmodel.cn/api/paas/v4"
-DEFAULT_MODEL = "glm-5.3-flash"
+DEFAULT_MODEL = "glm-4.7-flash"
+# 智谱官方标注的免费文本模型（按新到旧）；付费模型欠费时自动切换，不额外花钱
+FREE_MODELS = ("glm-4.7-flash", "glm-4.5-flash", "glm-4-flash-250414")
 
 SYSTEM_PROMPT = (
     "你是一名 A 股收盘复盘编辑，熟悉国家队资金、宽基 ETF 份额、电解铝产业链。"
@@ -56,38 +58,51 @@ def build_payload(data):
     return trimmed
 
 
-def llm_chat(messages):
-    api_key = os.environ.get("LLM_API_KEY", "").strip()
-    base = (os.environ.get("LLM_BASE_URL", "").strip() or DEFAULT_BASE).rstrip("/")
-    model = os.environ.get("LLM_MODEL", "").strip() or DEFAULT_MODEL
-    if not api_key:
-        raise RuntimeError("未配置 LLM_API_KEY")
-    body = {
-        "model": model,
-        "messages": messages,
-        "temperature": 0.3,
-        "reasoning_effort": "low",
-    }
-    delays = (10, 30, 60)
-    last = None
-    for attempt in range(4):
+def _try_model(base, api_key, model, messages):
+    """对单个模型最多请求两次；返回正文，失败抛异常（附带最后一次响应文本）。"""
+    body = {"model": model, "messages": messages, "temperature": 0.3, "reasoning_effort": "low"}
+    last, last_text = None, ""
+    for attempt in range(2):
+        response = None
         try:
             response = requests.post(base + "/chat/completions", json=body, timeout=300, headers={
                 "Authorization": "Bearer " + api_key, "Content-Type": "application/json"})
-            if response.status_code == 400:
-                # 个别兼容网关不认 reasoning_effort，去掉后重试
-                body.pop("reasoning_effort", None)
+            last_text = response.text or ""
+            if response.status_code == 400 and "reasoning_effort" in last_text:
+                body.pop("reasoning_effort", None)  # 个别兼容网关不认该字段
+                continue
             if response.status_code != 200:
-                print("[LLM] HTTP %d：%s" % (response.status_code, response.text[:300]))
+                print("[LLM] %s HTTP %d：%s" % (model, response.status_code, last_text[:200]))
             response.raise_for_status()
-            payload = response.json()
-            return payload["choices"][0]["message"]["content"].strip()
+            return response.json()["choices"][0]["message"]["content"].strip()
         except Exception as error:  # noqa: BLE001
             last = error
-            if attempt < len(delays):
-                print("[LLM] 第 %d 次失败：%s，%ds 后重试" % (attempt + 1, error, delays[attempt]))
-                time.sleep(delays[attempt])
-    raise last
+            if '"code":"1113"' in last_text or "余额不足" in last_text:
+                raise RuntimeError("MODEL_UNAVAILABLE:" + last_text[:120])
+            if attempt == 0:
+                time.sleep(3)
+    raise RuntimeError(str(last))
+
+
+def llm_chat(messages):
+    api_key = os.environ.get("LLM_API_KEY", "").strip()
+    base = (os.environ.get("LLM_BASE_URL", "").strip() or DEFAULT_BASE).rstrip("/")
+    if not api_key:
+        raise RuntimeError("未配置 LLM_API_KEY")
+    primary = os.environ.get("LLM_MODEL", "").strip() or DEFAULT_MODEL
+    candidates = [primary] + [model for model in FREE_MODELS if model != primary]
+    errors = []
+    for model in candidates:
+        try:
+            text = _try_model(base, api_key, model, messages)
+            if not text.strip():
+                raise RuntimeError("返回内容为空")
+            print("[LLM] 模型 %s 生成成功" % model)
+            return text
+        except Exception as error:  # noqa: BLE001
+            errors.append("%s: %s" % (model, str(error)[:150]))
+            print("[LLM] 模型 %s 不可用，尝试下一个" % model)
+    raise RuntimeError("所有模型均失败 -> " + " | ".join(errors))
 
 
 def _fmt(value, digits=2, suffix=""):
