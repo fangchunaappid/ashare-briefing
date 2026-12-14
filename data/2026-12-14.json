@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "fetch_time": "2026-12-14T19:54:48.722812+08:00",
+ "fetch_time": "2026-12-14T20:21:08.027440+08:00",
  "status": {
   "交易日校验": "ok",
   "指数行情": "ok",
@@ -584,26 +584,29 @@
    "today_volume": 12195545.0,
    "prev_avg_volume": 21000093.5,
    "volume_spike_ratio": 0.58,
-   "fund_total_shares": 33023217664.0,
-   "fund_total_shares_yi": 330.23,
+   "fund_total_shares": 33011217664.0,
+   "fund_total_shares_yi": 330.11,
    "fund_shares_date": "2026-12-14",
    "_shares_src": "东财"
   }
  ],
  "沪铝主力": {
-  "name": "沪铝主连",
+  "name": "沪铝主力/连续(铝连续)",
   "price": 18860.0,
-  "prev_close": 19225.0,
+  "prev_settlement": 19365.0,
   "change_pct": -2.61,
-  "volume": 406380.0,
-  "amount": 38556223225.0
+  "open": 19345.0,
+  "high": 19350.0,
+  "low": 18735.0,
+  "open_interest": 319809.0,
+  "quote_date": "2026-12-14"
  },
  "LME铝": {
   "name": "综合铝03",
-  "price": 2731.0,
+  "price": 2722.0,
   "prev_close": 2755.5,
-  "change_pct": -0.29,
-  "volume": 11807.0,
+  "change_pct": -0.62,
+  "volume": 12518.0,
   "amount": null,
   "source": "eastmoney"
  },
@@ -726,9 +729,9 @@
     "source": "TradingView"
    },
    {
-    "title": "【A股收盘】A股早盘低位震荡沪指半日跌1.02% 半导体、通信设备等板块受压居前_滚动新闻_财经",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SQ3lPTGR4RFNUOWxxYjd2cVJDb0dJY0JQTExZUFNkNURacUpUUW5Ja2FURk5XZzFneWU2Wkx5OVBwVjFJa1pWZ3dvSWVHVmNjS2pUMDFwaGkxWmYweE5qNA?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 03:31:39 GMT",
+    "title": "【A股收盘】A股午后跌幅持续收窄沪指收跌0.65% 半导体、消费电子等板块跌幅居前_滚动新闻_财经",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oODhGNEhWN0pJSERVNTVOY3c1RDV4OXNmNUJfU3FRQ2ROQ2d4T1NTemFPZVNJWWFiV1hMck15ZGV4SElGVmtDbVBtSDlPSVBhT0drUDNwSUdtVVlUWjk4eA?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 07:03:19 GMT",
     "source": "证券之星"
    },
    {
@@ -834,6 +837,12 @@
     "source": "中新经纬"
    },
    {
+    "title": "氧化铝行业如何破局？",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RVkJQOXZjTU1Xd2g4M2l5M3c2RTdlU3hoXzNWa0ZuZVl5b2puem41eXJDQW40dTNLX21ObmotZHJpWno3VHkwUFNMU0M2SHhsang0UzA4aWFnSVd1MVBYMWw5M2FvN3o2Vm1yOE1MQVdtdw?oc=5",
+    "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
+    "source": "上海有色金属网"
+   },
+   {
     "title": "中国宏桥管理层：看好今年铝价表现",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rQXBjeV9RVlAza3doTGlSM0xTaDR5bU15NVNSOGl6VW5ZamFWZldMY1JJQnpZY1pzSlJTLVhnVElDMFpUdEJYWjEyUUNCekxYR1c1NHFxVQ?oc=5",
     "pubDate": "Wed, 25 Mar 2026 07:00:00 GMT",
@@ -844,12 +853,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wUy1uYVprclFCd1hKaUtHSmxoWFdpQXhyR0F3dm1oSE1vai1Na0hiUFVBZjViMnFsNXhsWDBOZkZEMUhPbU5sR1FvQVhnc241NW5SMHBn?oc=5",
     "pubDate": "Sun, 25 Oct 2026 07:00:00 GMT",
     "source": "雪球"
-   },
-   {
-    "title": "全球铝业龙头中国铝业！全产业链布局，新能源赛道打开铝需求增量",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WWRsT3FkWWpOMWdPQXJwNWpjS2tscjVVTG44amRPVFVMMm1SekZtcGtOMEVhRWRoUXQySUxoY2NyWTdWQ1B4YXNBSWRnN1U4bjhvbTFB?oc=5",
-    "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
-    "source": "腾讯新闻"
    }
   ],
   "电解铝产能": [
@@ -872,16 +875,16 @@
     "source": "财新网"
    },
    {
-    "title": "中能观察丨电价普跌下的市场演进",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zU09qdlhjMk5OQnpGRHpvVU1ySGx0SHdPOGlpal9hTjNYZVR2ZDZDbF9ZRzQ4QUVkMnVqYXpQYU1FcHJ3Q2RmRTJ4Q2JiekhUVHZUZ3JuS0hLUUxKS2hwTGhmRllScXMyb1RLRUJUUnE?oc=5",
-    "pubDate": "Wed, 04 Mar 2026 08:00:00 GMT",
-    "source": "中国能源新闻网"
-   },
-   {
     "title": "不止省电费！中铝落子青海新能源，破解电解铝绿电供给难题",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBreHhscTNweFk2OG1QNlMyN3pNUFpPQkNZR1FUUXBHZ0tDMGR6ei1tWUNCMGxocGRlTi1TS1FrbG0tLUQ2ZmwtNHNMMnE0Rm4tR0VsdzF3?oc=5",
     "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
     "source": "QQ News"
+   },
+   {
+    "title": "中能观察丨电价普跌下的市场演进",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zU09qdlhjMk5OQnpGRHpvVU1ySGx0SHdPOGlpal9hTjNYZVR2ZDZDbF9ZRzQ4QUVkMnVqYXpQYU1FcHJ3Q2RmRTJ4Q2JiekhUVHZUZ3JuS0hLUUxKS2hwTGhmRllScXMyb1RLRUJUUnE?oc=5",
+    "pubDate": "Wed, 04 Mar 2026 08:00:00 GMT",
+    "source": "中国能源新闻网"
    },
    {
     "title": "美银维持中国宏桥(01378)“买入”评级及30港元目标 一体化成本优势支撑盈利 高端铝加工成拓展重点-证券之星",
@@ -904,12 +907,6 @@
     "source": "财联社"
    },
    {
-    "title": "未知机构:《天风金属 新材料 南山铝业26中报点评分红超|研报》",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oSVFPdTQxUkROeEhLWTQ4QjYyOWI2OV9DU3V2ejdHZmMzQ2hBR1VfUWlTSWZwZHFaUndGLUZmaHFIWFV1Uk53WlVzQklJdHlH?oc=5",
-    "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT",
-    "source": "发现报告"
-   },
-   {
     "title": "电解铝价格延续强势，中国铝业等有望放大利润空间",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDenYxbklacmZQZkczZWZ2VThvbkJZSE42UTdpZUUxUGZnd05XYlIxMFYtLWVJVlU3Q3dkbTVnUWFweWZnRGItOHhMdVpKUEhTaU9KUEx4cnNLbzktTHIzMHJfdmNkdw?oc=5",
     "pubDate": "Sun, 21 Dec 2025 08:00:00 GMT",
@@ -926,161 +923,185 @@
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02OUJ0dzM5TW9qUkgtRVZXVlg2UmtMcDJXa0Z1XzhZVTlYTFpneWU2MTRlNm1pWV9MZUg4TFA3SzU5WWRrSnZ2SFdSTWNRQkRzSVdhQ2Z6djc?oc=5",
     "pubDate": "Wed, 28 Jan 2026 05:07:05 GMT",
     "source": "Jiemian.com"
+   },
+   {
+    "title": "供需格局失衡，铝代铜成为产业必然？",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCQ215SVhHcFhxUFUtejBmallLTkxCN2lGdmxPTEkxNE9JNUpldzd2Vm1nbklWT25SU04ybWRWRmNLNzN4QjlGaGdWVXlFcFpjVWdz?oc=5",
+    "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+    "source": "华尔街见闻"
    }
   ],
   "新浪7x24快讯": [
    {
-    "time": "2026-12-14 19:55:25",
-    "text": "AECOM将为英国就业与养老金部的房地产项目提供战略咨询服务，以支持供应链和采购现代化。",
+    "time": "2026-12-14 20:21:46",
+    "text": "【海南海药：控股子公司及公司涉及三起诉讼，涉案金额合计8481.97万元】海南海药公告，公司控股子公司重庆天一起诉重庆金赛买卖合同纠纷，请求支付货款2094.05万元及利息；控股子公司廉桥药都起诉一品东方买卖合同纠纷，请求支付货款2332.01万元及违约金309.36万元；重庆金赛起诉控股子公司海口市制药厂及公司合同纠纷，请求返还市场推广费本金2976.01万元及逾期利息464.53万元，以上共计3440.55万元，并要求公司承担连带清",
     "link": ""
    },
    {
-    "time": "2026-12-14 19:55:12",
-    "text": "【中国银行行长张辉会见“萨穆鲁克—卡泽纳”主权财富基金管理委员会主席杰尼斯·卡西姆别克】中国银行消息，12月14日，中国银行行长张辉在中国银行总行大厦会见“萨穆鲁克—卡泽纳”主权财富基金（以下简称“萨穆鲁克—卡泽纳”）管理委员会主席杰尼斯·卡西姆别克一行，双方围绕加强融资领域合作、拓展人民币国际使用场景等话题深入交流。双方一致表示，中国银行和萨穆鲁克—卡泽纳业务合作前景广阔，将以此次会谈为契机，进一步深化互信，在债券承销、跨境融资及人民",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2381216.d.html"
+    "time": "2026-12-14 20:20:58",
+    "text": "TeraWulf将为肯塔基州Justified数据中心的部分建设提供融资。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2401232.d.html"
    },
    {
-    "time": "2026-12-14 19:55:03",
-    "text": "【云知声：与海光信息订立战略合作协议】云知声(09678.HK)公告，当日与海光信息技术股份有限公司订立战略合作协议，旨在将公司在人工智能大模型及行业应用领域的技术专长与海光信息在国产高端处理器和计算平台领域的研发积淀相结合，打造“国产算力+国产大模型+行业应用”全栈自主可控人工智能解决方案。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2381110.d.html"
+    "time": "2026-12-14 20:20:10",
+    "text": "标普全球完成对Agusto & Company Limited的多数股权投资，扩大评级在非洲债务市场的影响力。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2400457.d.html"
    },
    {
-    "time": "2026-12-14 19:54:47",
-    "text": "【*ST东珠：触及终止上市情形 12月15日起停牌】*ST东珠公告称，截至2026年12月14日，公司股票收盘总市值已连续20个交易日均低于5亿元，已触及终止上市情形。公司股票自2026年12月15日开市起停牌，上交所上市委员会将在相关期限届满或听证程序结束后15个交易日内审议是否终止公司股票上市。公司需尽快聘请主办券商，确保股票摘牌之日起45个交易日内可在全国中小企业股份转让系统挂牌转让。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2380992.d.html"
+    "time": "2026-12-14 20:20:06",
+    "text": "【全日空上调明年1至2月国际航线燃油附加费】12月14日消息，日本全日空航空公司将上调2027年1至2月出票的国际航线机票燃油附加费。其中，由日本出发的北美、欧洲航线单程为6.5万日元，与今年7至8月出票部分持平，并达到历史最高水平。飞往亚洲及其他地区的航线燃油附加费也将同步上调。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4692972.d.html"
    },
    {
-    "time": "2026-12-14 19:54:44",
-    "text": "【*ST东珠：股票交易严重异常波动 提示退市风险】*ST东珠公告称，公司股票2026年12月1日至12月14日连续十个交易日收盘价格跌幅偏离值累计超50%，属于股票交易严重异常波动情形。公司股票可能存在因市值低于5亿元而终止上市的风险，若连续20个交易日每日收盘总市值均低于5亿元，上交所将决定终止其股票上市，且不进入退市整理期。公司目前生产经营情况正常，经自查并向控股股东、实控人核实，不存在应披露而未披露的重大事项，董监高及控股股东等在",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2998749.d.html"
+    "time": "2026-12-14 20:19:41",
+    "text": "哥伦比亚已启动对嫌疑人的美国引渡程序。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7887238.d.html"
    },
    {
-    "time": "2026-12-14 19:54:39",
-    "text": "【今年1至11月国开行发放基础设施贷款超1.4万亿元】据国家开发银行消息，今年以来，国开行立足职能定位，聚焦主责主业，围绕服务优化基础设施布局、结构、功能和系统集成，加力支持以“六张网”为代表的现代化基础设施体系建设，着力推进交通、能源、水利等基础设施数智化升级，把高质量金融服务贯穿项目规划、建设、运营全过程。今年1至11月，国开行发放基础设施贷款超1.4万亿元，基础设施投融资占比进一步提升。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2998674.d.html"
+    "time": "2026-12-14 20:19:36",
+    "text": "【浙商中拓：董事会审议通过“十五五”发展规划等九项议案】浙商中拓公告，公司第九届董事会2026年第四次临时会议于2026年12月14日以通讯方式召开，应出席董事8人，实际出席8人。会议审议通过《公司“十五五”发展规划》、2027年度拟继续开展商品套期保值期现结合业务、2027年拟继续开展外汇套期保值业务、使用自有闲置资金购买低风险银行理财产品、拟变更公司第九届董事会董事、聘任公司第九届董事会证券事务代表、预计公司2027年度日常关联交易",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2400151.d.html"
    },
    {
-    "time": "2026-12-14 19:53:36",
-    "text": "【联泰环保：重大资产出售将被动形成财务资助及担保】联泰环保公告称，公司拟向上实晢杰出售汕头联泰、湖南联泰100%股权，交易完成后相关项目公司不再纳入合并报表范围，将被动形成财务资助及对外担保。截至2026年11月30日，公司对相关项目公司其他应收款合计11.59亿元，预计交割日财务资助规模不超过13.29亿元。截至2026年12月14日，公司为相关项目公司提供的连带责任担保、质押担保合计余额不超过39.95亿元（剔除重复计算部分）。交易",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2380203.d.html"
+    "time": "2026-12-14 20:19:06",
+    "text": "哥伦比亚检察官坎西诺表示，总统仍面临危险。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3015742.d.html"
    },
    {
-    "time": "2026-12-14 19:53:27",
-    "text": "以色列总理艾森科特在首次内阁会议上宣布决定成立国家调查委员会，称此举旨在为过去承担责任并恢复公众信任。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4672604.d.html"
+    "time": "2026-12-14 20:18:49",
+    "text": "白宫国家经济委员会主任哈塞特表示，目前没有针对美联储理事库克的刑事调查。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3015561.d.html"
    },
    {
-    "time": "2026-12-14 19:53:08",
-    "text": "三位消息人士称，卡塔尔能源公司已告知部分亚洲和欧洲客户，2027年液化天然气供应将有所改善。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2379786.d.html"
+    "time": "2026-12-14 20:18:01",
+    "text": "FIMI与赫伯罗特提议从以色列政府手中收购ZIM。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2398854.d.html"
    },
    {
-    "time": "2026-12-14 19:53:05",
-    "text": "两位知情人士称，爱迪生预计卡塔尔能源明年将交付其长期合同项下三分之二的合同液化天然气量。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2379736.d.html"
+    "time": "2026-12-14 20:17:23",
+    "text": "【ST云动：公司及控股子公司部分债务逾期】ST云动公告称，因暂时性流动资金紧张，公司及控股子公司无锡同益汽车动力技术有限公司阶段性出现部分债务逾期，截至公告披露日，金融债务逾期金额合计4805.93万元，占公司最近一期经审计净资产的7.33%。公司正通过加大应收账款回收等多渠道筹措资金，与债权人协商化解债务风险。此外，债权人昆明市鹤源工贸有限公司以公司不能清偿到期债务且明显缺乏清偿能力但具备重整价值为由，向法院申请对公司进行重整及预重整",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4690965.d.html"
    },
    {
-    "time": "2026-12-14 19:52:46",
-    "text": "【金融监管总局：稳妥实施房地产发展新模式相关融资制度】12月14日，金融监管总局党委召开会议。会议要求，引导金融机构做好“五篇大文章”，加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。持续完善适应科技创新规律的金融服务模式。进一步发挥支持小微企业融资协调工作机制作用。稳妥实施房地产发展新模式相关融资制度。优化财政金融协同促内需政策。优化用好新型政策性金融工具。推进灾害保障体系建设，加快发展商业养老保险、长期护",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7868317.d.html"
+    "time": "2026-12-14 20:17:15",
+    "text": "【金科股份：连续14个交易日股价低于1元 存面值退市风险】金科股份公告称，截至2026年12月14日，公司股票收盘价格已连续十四个交易日均低于1元，存在可能因股价低于面值被终止上市的风险。根据相关规则，若公司股票连续二十个交易日收盘价均低于1元，深交所将终止其股票上市交易，且因触及交易类强制退市情形终止上市的股票不进入退市整理期。公司管理层正通过回购股份、优化业务结构等措施改善经营基本面，将按规定及时履行信息披露义务。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4690865.d.html"
    },
    {
-    "time": "2026-12-14 19:52:22",
-    "text": "【金融监管总局：严防增量、妥处存量、严防“爆雷”，统筹用好各类风险处置资源】12月14日，金融监管总局党委召开会议。会议要求，扎实推进地方中小金融机构改革化险，严防增量、妥处存量、严防“爆雷”，统筹用好各类风险处置资源。稳妥推进中小金融机构减量提质。督促金融机构有序做好融资平台存量债务重组和置换，优化完善相关金融支持政策。深入实施防非打非总体战三年行动方案，对各类非法金融活动保持高压严打态势，守护好人民群众“钱袋子”。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2997003.d.html"
+    "time": "2026-12-14 20:17:00",
+    "text": "赫伯罗特股份公司：德意志联邦共和国和汉堡自由汉萨市已表示有意通过国家担保支持赫伯罗特与 FIMI 之间的商业关系。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4690627.d.html"
    },
    {
-    "time": "2026-12-14 19:52:12",
-    "text": "【住房城乡建设部将地震应急响应由三级提升至二级 派出工作组赴甘肃灾区指导开展抗震救灾工作】12月14日5时13分，甘肃省白银市会宁县发生5.8级地震。住房城乡建设部认真贯彻落实习近平总书记重要指示精神，根据最新震情，将地震应急响应由三级提升至二级，并派出工作组赶赴灾区，指导开展震后房屋建筑和市政设施安全应急评估、抢险抢修等工作。（中国建设报）",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2996905.d.html"
+    "time": "2026-12-14 20:16:53",
+    "text": "哥伦比亚表示，已拘留与总统遇袭事件有关的第五名嫌疑人。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2397942.d.html"
    },
    {
-    "time": "2026-12-14 19:51:40",
-    "text": "美国银行全球研究将意法半导体的目标价从72欧元下调至59欧元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2996488.d.html"
+    "time": "2026-12-14 20:16:41",
+    "text": "葡萄牙2027年净融资需求将达167亿欧元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3013950.d.html"
    },
    {
-    "time": "2026-12-14 19:51:26",
-    "text": "【美银：芯片股或再跌 10%，上调迈威尔科技、Coherent公司评级】美国银行分析师表示，美国半导体板块可能再下跌 10% 至 15%，随着盈利预期开始重新调整，或于明年一季度触底。他们将博通、迈威尔科技、Coherent、美光科技和 Synopsys 列为明年的行业首选。以 Vivek Arya 为首的分析师表示，过往周期显示，费城半导体指数可能进一步跌至 8000 至 8500 点左右，原因是利率上升、围绕英伟达的不确定性，令后续",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2996314.d.html"
+    "time": "2026-12-14 20:16:30",
+    "text": "市场消息：以色列新政府批准成立国家调查委员会，调查导致哈马斯发动10月7日袭击以及加沙战争的失职问题。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2397572.d.html"
    },
    {
-    "time": "2026-12-14 19:51:05",
-    "text": "【航锦科技澄清：与DeepSeek无任何业务往来，也未持有其股权】航锦科技发布异动公告，公司股票连续2个交易日收盘价格涨幅偏离值累计达到20%以上，根据深圳证券交易所相关规定，属于股票交易异常波动的情况。针对市场关注公司为“DeepSeek概念股”的情况，公司主营业务涉及智算算力、电子和化工三大板块，与杭州深度求索人工智能基础技术研究有限公司无任何业务往来，也未持有深度求索的股权。敬请广大投资者注意投资风险。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4670692.d.html"
+    "time": "2026-12-14 20:16:09",
+    "text": "  【国家外汇局： 扩大资本项目“网上办”业务范围 】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。 扩大资本项目“网上办”业务范围。允许境内机构境外衍生业务、内保外贷、境内机构境外放款、内保外贷担保履约形成对外债权等相关资本项下行政许可业务通过国家外汇局数字外管平台线上提交申请。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4689832.d.html"
    },
    {
-    "time": "2026-12-14 19:50:53",
-    "text": "【证监会：加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市】中国证监会党委传达学习贯彻中央经济工作会议精神。其中提出，提升服务实体经济质效。紧扣激发内需潜力，支持新型消费、现代服务业以及传统产业等领域优质企业融资发展。完善多层次债券市场体系，助力民营企业债券融资，支持构建房地产发展新模式，稳步推进REITs扩围提质。加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市，更好维护产业链供应链安全。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2377979.d.html"
+    "time": "2026-12-14 20:15:55",
+    "text": "  【国家外汇局： 允许境内银行离岸部门贷款所涉部分登记由银行直接办理】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。 允许境内银行离岸部门贷款所涉部分登记由银行直接办理。宏观审慎管理模式下，符合条件的非金融企业债务人向境内银行离岸部门借用离岸贷款，发生提款/还本付息时，应在其所属国家外汇局省级分局辖内银行办理非资金划转类提款/还本付息登记。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4689649.d.html"
    },
    {
-    "time": "2026-12-14 19:49:55",
-    "text": "【东京市中心二手房价13年半来首次同比下跌】东京市中心的二手房价格13年半来首次低于上年同期水平。此前由于房价飙升，刚需群体的购房行为出现萎缩，房贷利率上升也成为沉重负担。此前一直推高房价的投资性购房也因为对政策心存警惕而趋于降温。东京二手房的价格迎来下跌局面。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2377191.d.html"
+    "time": "2026-12-14 20:15:40",
+    "text": "  【国家外汇局： 允许境外直接投资登记异地办理 】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。 允许境外直接投资登记异地办理。境内机构因业务需要可在其所属国家外汇局省级分局辖内异地银行办理境外直接投资登记及变更、注销登记。异地经办银行应做好登记业务办理的真实性、合规性审核。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2396945.d.html"
    },
    {
-    "time": "2026-12-14 19:49:44",
-    "text": "【深圳预期十五五每万人150件高价值专利】近日，《深圳市知识产权保护和运用“十五五”规划》正式印发，设置6个主要预期指标。其中，对标国家、广东省规划设置5个指标：每万人口高价值发明专利拥有量150件；专利密集型产业增加值占GDP比重33%；版权产业增加值占GDP比重15%；知识产权使用费进出口累计总额3000亿元；知识产权保护社会满意度91分。另有一项深圳独有的指标——新增知识产权公共服务节点、网点50家。（21财经）",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2377072.d.html"
+    "time": "2026-12-14 20:15:35",
+    "text": "【国家外汇局：扩大资本项目“网上办”业务范围】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。允许境内机构境外衍生业务、内保外贷、境内机构境外放款、内保外贷担保履约形成对外债权等相关资本项下行政许可业务通过国家外汇局数字外管平台线上提交申请。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3013139.d.html"
    },
    {
-    "time": "2026-12-14 19:49:01",
-    "text": "美国银行全球研究将AMD的目标价从700美元下调至550美元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4669085.d.html"
+    "time": "2026-12-14 20:15:09",
+    "text": "【国家外汇局： 全国推广融资租赁母子公司共享外债额度 】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。 全国推广融资租赁母子公司共享外债额度。宏观审慎管理模式下，融资租赁公司子公司在自身外债额度不足时，可使用其母公司尚未使用的外债额度借用外债。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4688943.d.html"
    },
    {
-    "time": "2026-12-14 19:48:53",
-    "text": "【物联网ETF易方达：触发合同终止情形 12月15日起停牌】物联网ETF易方达公告称，截至2026年12月14日，该基金已连续50个工作日基金资产净值低于5000万元，触发基金合同约定的终止情形，将依法进行清算并终止基金合同，无需召开基金份额持有人大会。基金最后运作日为2026年12月21日，12月22日起进入清算程序。为保护基金份额持有人利益，基金自2026年12月15日起停牌直至终止上市，基金管理人将按规定申请办理基金终止上市事宜。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2994567.d.html"
+    "time": "2026-12-14 20:14:52",
+    "text": "【国家外汇管理局：支持跨境电商等贸易新业态发展 优化服务贸易跨境资金结算】近日，国家外汇管理局党组书记、局长朱鹤新主持召开党组（扩大）会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实措施。会议强调，有序扩大外汇领域高水平自主开放，积极服务对外开放新格局。深化贸易便利化改革，支持跨境电商等贸易新业态发展，优化服务贸易跨境资金结算。统筹人民币国际化与资本项目开放，加大跨境融资便利化的政策供给",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2396197.d.html"
    },
    {
-    "time": "2026-12-14 19:48:50",
-    "text": "【易方达中证物联网主题ETF：触发合同终止情形 将进入清算程序】易方达中证物联网主题ETF公告称，截至2026年12月14日，该基金已连续50个工作日基金资产净值低于5000万元，触发基金合同约定的终止情形，无需召开基金份额持有人大会。基金最后运作日为2026年12月21日，自2026年12月15日起停止申购业务并停牌直至终止上市，2026年12月22日起进入清算程序，终止办理申购赎回业务。进入清算程序后停止收取基金管理费和托管费，清算",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2376403.d.html"
+    "time": "2026-12-14 20:14:23",
+    "text": "【国家外汇局：下调关联企业借款类别风险转换因子系数至0.5】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。扩大跨境融资便利主体范围。创新型中小企业、制造业单项冠军企业、科改示范企业，（国家）企业技术中心、智能工厂梯度培育体系（先进级及以上）以及农业农村部重点实验室名单内企业等科技企业，原则上可在不超过等值1000万美元额度内借用外债。其中，有关部门依托“创新积分制”遴选的符合条件的企业原则上可在不超过等值2000万美元",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4688347.d.html"
    },
    {
-    "time": "2026-12-14 19:48:43",
-    "text": "【达威股份：意大利孙公司引入新投资人事项终止】达威股份公告称，公司此前拟为2026年1月在意大利注册的达威化学品引入新投资人，将其投资计划从300.00万欧元提升至1000.00万欧元，各股东按比例出资用于建设生产线和实验室。截至公告披露日，拟引入的新投资人未按约定认缴出资且不再履行出资义务，本次股权合作自动终止，公司在达威化学品的股权占比恢复至99%，投资额为990.00万欧元。本次终止不影响公司对标的公司的控制权，不构成重大资产重组",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2376346.d.html"
+    "time": "2026-12-14 20:14:21",
+    "text": "【国家外汇局：境外投资备用金汇出为每月不超过等值20万美元】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。境内机构以备用金名义汇出资金用于境外企业房租、水电、人员、办公、交通、税费、零星采购等日常小额经营开支的，可凭备用金境外使用用途承诺函在银行办理。境外投资备用金汇出为每月不超过等值20万美元，且累计不超过该境内机构境外直接投资登记汇出额度的10%。对于未按承诺用途使用备用金的，将依法对境内机构进行查处。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2395765.d.html"
    },
    {
-    "time": "2026-12-14 19:48:30",
-    "text": "【中闽能源：拟每股派发现金红利0.047元，合计派发8944.08万元】中闽能源公告，公司2026年中期利润分配方案拟向全体股东每股派发现金红利0.047元（含税），以公司当前总股本19.03亿股为基数计算，拟派发现金红利8944.08万元（含税）。本次利润分配以实施权益分派股权登记日登记的总股本为基数，在实施权益分派的股权登记日前公司总股本发生变动的，拟维持分配总额不变，相应调整每股分配比例。该方案已于2026年12月14日经公司第十",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4668723.d.html"
+    "time": "2026-12-14 20:13:53",
+    "text": "印度11月石油进口额为268亿美元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3011873.d.html"
    },
    {
-    "time": "2026-12-14 19:48:26",
-    "text": "美国银行全球研究将英特尔的目标价从80美元下调至60美元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2994311.d.html"
+    "time": "2026-12-14 20:13:24",
+    "text": "Stifel将渤健的评级从买入下调至持有，并将目标价从286美元上调至307美元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf3011506.d.html"
    },
    {
-    "time": "2026-12-14 19:47:50",
-    "text": "美国银行全球研究将Arm Holdings的目标价从230美元下调至175美元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4668253.d.html"
+    "time": "2026-12-14 20:12:36",
+    "text": "【国家外汇管理局进一步优化跨境投融资便利化政策】国家外汇管理局发布进一步优化跨境投融资便利化政策有关事宜的通知。境内机构可在一定金额内凭支付命令函将资本项目收入（指资本金和外债资金）直接结汇支付至境内人民币账户，资金使用应遵守资本项目收入使用负面清单要求。资本项目收入直接结汇支付金额为每月不超过等值50万美元。境内机构以备用金名义使用资本项目收入的相关规定不再执行。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2394193.d.html"
    },
    {
-    "time": "2026-12-14 19:47:02",
-    "text": "【DeepSeek更新Flash模型版本】DeepSeek官网消息，DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4667715.d.html"
+    "time": "2026-12-14 20:12:13",
+    "text": "法国极右翼表示，不会因预算案对政府提出不信任动议。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2393769.d.html"
    },
    {
-    "time": "2026-12-14 19:46:32",
-    "text": "【达威股份：终止认缴1.37亿元合伙企业出资】达威股份公告，公司此前于2026年8月20日董事会审议通过，拟与上海卓戴无疆科技合伙企业（有限合伙）、自然人朱猛共同出资设立四川天府新区达威萤矽科技合伙企业（有限合伙），合伙企业规模2.6亿元，公司作为有限合伙人认缴出资1.37亿元。2026年12月14日，公司董事会审议通过终止对外投资议案，截至目前合伙企业合伙人均未实缴出资，鉴于市场环境变化及公司资金安排调整，公司决定退出合伙企业，本次退",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2374796.d.html"
+    "time": "2026-12-14 20:12:01",
+    "text": "潘兴广场宣布已被纳入罗素1000指数，自12月14日起生效。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2393567.d.html"
    },
    {
-    "time": "2026-12-14 19:45:55",
-    "text": "StoneX首次覆盖Anthropic，给予买入评级，目标价150美元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7863579.d.html"
+    "time": "2026-12-14 20:11:32",
+    "text": "参议员沃伦表示，哈塞特和普尔特将不得不向国会作出解释。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4685760.d.html"
    },
    {
-    "time": "2026-12-14 19:45:45",
-    "text": "瑞穗证券开始覆盖Anthropic，给予“跑赢大盘”评级，目标价145美元。",
-    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4666723.d.html"
+    "time": "2026-12-14 20:11:19",
+    "text": "德意志银行将Spotify的目标价从655美元上调至730美元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4685463.d.html"
    }
   ],
   "新浪财经滚动": [
+   {
+    "title": "印度11月零售通胀升至6.17%，低于市场预期",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2395954.shtml",
+    "time": "12-14 20:14",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "证监会出手！A股公司及实控人双双遭立案",
+    "link": "https://finance.sina.com.cn/stock/s/2026-12-14/doc-inkecckm2392639.shtml",
+    "time": "12-14 20:00",
+    "source": "市场资讯"
+   },
+   {
+    "title": "投资者评估后续加息可能性，美国国债收益率小幅走高",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckm2383461.shtml",
+    "time": "12-14 19:58",
+    "source": "环球市场播报"
+   },
    {
     "title": "BP达成36亿美元交易，结束其超过60年的北海油气生产业务",
     "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecckn7866022.shtml",
@@ -1362,116 +1383,98 @@
     "link": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-14/doc-inkeaxae4005620.shtml",
     "time": "12-14 17:11",
     "source": "市场资讯"
-   },
-   {
-    "title": "罚1.1亿！涉嫌欺诈发行",
-    "link": "https://finance.sina.com.cn/stock/s/2026-12-14/doc-inkeaxai3049738.shtml",
-    "time": "12-14 17:07",
-    "source": "市场资讯"
-   },
-   {
-    "title": "央行：前十一个月人民币存款增加23.03万亿元",
-    "link": "https://finance.sina.com.cn/china/2026-12-14/doc-inkeawzz1713100.shtml",
-    "time": "12-14 17:06",
-    "source": "央行"
-   },
-   {
-    "title": "央行：前十一个月社会融资规模增量累计为30.21万亿元",
-    "link": "https://finance.sina.com.cn/china/2026-12-14/doc-inkeaxam4668065.shtml",
-    "time": "12-14 17:06",
-    "source": "央行"
    }
   ],
   "东方财富公告": [
    {
-    "title": "联泰环保:第六届董事会独立董事专门会议第二次会议决议",
-    "stock_code": "603797",
+    "title": "海南海药:关于公司涉及诉讼的公告",
+    "stock_code": "000566",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/603797/AN202612141832704101.html"
+    "link": "https://data.eastmoney.com/notices/detail/000566/AN202612141832704695.html"
    },
    {
-    "title": "联泰环保:关于重大资产出售被动形成财务资助及对外担保的公告",
-    "stock_code": "603797",
+    "title": "浙商中拓:关于拟变更公司董事的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/603797/AN202612141832704100.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704687.html"
    },
    {
-    "title": "联泰环保:申万宏源承销保荐关于联泰环保重大资产出售被动形成财务资助及对外担保的核查意见",
-    "stock_code": "603797",
+    "title": "浙商中拓:关于修订《公司章程》及《公司董事会议事规则》的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/603797/AN202612141832704098.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704686.html"
    },
    {
-    "title": "联泰环保:第六届董事会第三次会议决议公告",
-    "stock_code": "603797",
+    "title": "浙商中拓:关于2027年度拟继续开展商品套期保值期现结合业务的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/603797/AN202612141832704099.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704685.html"
    },
    {
-    "title": "联泰环保:关于2026年第二次临时股东会增加临时提案的公告",
-    "stock_code": "603797",
+    "title": "浙商中拓:第九届董事会2026年第四次临时会议决议公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/603797/AN202612141832704102.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704684.html"
    },
    {
-    "title": "恒工精密:关于向不特定对象发行可转换公司债券摊薄即期回报、采取填补措施及相关主体承诺的公告(修订稿)",
-    "stock_code": "301261",
+    "title": "浙商中拓:关于召开2026年第四次临时股东会的通知",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704036.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704675.html"
    },
    {
-    "title": "恒工精密:第二届董事会第二十一次会议决议公告",
-    "stock_code": "301261",
+    "title": "浙商中拓:关于使用自有闲置资金购买低风险银行理财产品的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704032.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704677.html"
    },
    {
-    "title": "恒工精密:独立董事提名人声明与承诺(李峰)",
-    "stock_code": "301261",
+    "title": "冀衡医药:关于控股股东部分股份质押的公告",
+    "stock_code": "002742",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704033.html"
+    "link": "https://data.eastmoney.com/notices/detail/002742/AN202612141832704674.html"
    },
    {
-    "title": "恒工精密:关于向不特定对象发行可转换公司债券预案及相关文件修订情况说明的公告",
-    "stock_code": "301261",
+    "title": "浙商中拓:关于聘任公司证券事务代表的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704038.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704676.html"
    },
    {
-    "title": "恒工精密:向不特定对象发行可转换公司债券的论证分析报告(修订稿)",
-    "stock_code": "301261",
+    "title": "浙商中拓:关于2027年拟继续开展外汇套期保值业务的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704034.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704672.html"
    },
    {
-    "title": "恒工精密:前次募集资金使用情况报告及鉴证报告",
-    "stock_code": "301261",
+    "title": "浙商中拓:关于预计公司2027年度日常关联交易的公告",
+    "stock_code": "000906",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704031.html"
+    "link": "https://data.eastmoney.com/notices/detail/000906/AN202612141832704673.html"
    },
    {
-    "title": "恒工精密:关于增加注册资本、修订《公司章程》并授权办理工商变更登记的公告",
-    "stock_code": "301261",
+    "title": "*ST实达:福建实达集团股份有限公司关于召开2026年第四次临时股东会的通知",
+    "stock_code": "600734",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704037.html"
+    "link": "https://data.eastmoney.com/notices/detail/600734/AN202612141832704660.html"
    },
    {
-    "title": "恒工精密:独立董事候选人声明与承诺(赵爱民)",
-    "stock_code": "301261",
+    "title": "*ST实达:福建实达集团股份有限公司董事会提名委员会实施细则",
+    "stock_code": "600734",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704039.html"
+    "link": "https://data.eastmoney.com/notices/detail/600734/AN202612141832704653.html"
    },
    {
-    "title": "恒工精密:独立董事提名人声明与承诺(高瑜彬)",
-    "stock_code": "301261",
+    "title": "*ST实达:福建实达集团股份有限公司2027年度预计日常关联交易的公告",
+    "stock_code": "600734",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832704035.html"
+    "link": "https://data.eastmoney.com/notices/detail/600734/AN202612141832704652.html"
    },
    {
-    "title": "恒工精密:独立董事候选人声明与承诺(李峰)",
-    "stock_code": "301261",
+    "title": "*ST实达:福建实达集团股份有限公司2026年第四次临时股东会会议材料",
+    "stock_code": "600734",
     "date": "2026-12-15",
-    "link": "https://data.eastmoney.com/notices/detail/301261/AN202612141832703989.html"
+    "link": "https://data.eastmoney.com/notices/detail/600734/AN202612141832704661.html"
    }
   ],
   "东财滚动要闻": [
@@ -1498,6 +1501,72 @@
     "link": "https://finance.eastmoney.com/a/202612143954735919.html",
     "time": "2026-12-14 17:00",
     "source": "央行网站"
+   },
+   {
+    "title": "外汇局：扩大跨境融资便利主体范围 符合条件的企业原则上可在不超过等值2000万美元额度内申请借用外债",
+    "link": "https://forex.eastmoney.com/a/202612143954891181.html",
+    "time": "2026-12-14 20:15",
+    "source": "财联社"
+   },
+   {
+    "title": "四川：14项引领性改革激活发展内生动力",
+    "link": "https://finance.eastmoney.com/a/202612143954892357.html",
+    "time": "2026-12-14 20:15",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "社会融资规模存量同比增长7%，央行最新发布",
+    "link": "https://forex.eastmoney.com/a/202612143954888866.html",
+    "time": "2026-12-14 20:09",
+    "source": "消费日报财经"
+   },
+   {
+    "title": "金融监管总局：加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度",
+    "link": "https://bank.eastmoney.com/a/202612143954884781.html",
+    "time": "2026-12-14 19:56",
+    "source": "证券时报网"
+   },
+   {
+    "title": "破除壁垒！证监会：研究建立资本市场投融资综合改革跨部委推进落实机制",
+    "link": "https://finance.eastmoney.com/a/202612143954885823.html",
+    "time": "2026-12-14 19:54",
+    "source": "华夏时报网"
+   },
+   {
+    "title": "金融监管总局：坚持金融监管严的基调不放松",
+    "link": "https://finance.eastmoney.com/a/202612143954879410.html",
+    "time": "2026-12-14 19:53",
+    "source": "财联社"
+   },
+   {
+    "title": "11月末中国社会融资规模存量超470万亿元",
+    "link": "https://forex.eastmoney.com/a/202612143954888747.html",
+    "time": "2026-12-14 19:52",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "广东湛江前11个月进出口规模超去年全年",
+    "link": "https://finance.eastmoney.com/a/202612143954892419.html",
+    "time": "2026-12-14 19:52",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "世界第一高坝！大渡河双江口水电站全容量投产",
+    "link": "https://finance.eastmoney.com/a/202612143954892881.html",
+    "time": "2026-12-14 19:50",
+    "source": "每日经济新闻"
+   },
+   {
+    "title": "国家服务业扩大开放综合试点示范建设第四批最佳实践案例发布",
+    "link": "https://finance.eastmoney.com/a/202612143954892511.html",
+    "time": "2026-12-14 19:50",
+    "source": "新华社"
+   },
+   {
+    "title": "多款新能源车发生智能化事故，监管出手了",
+    "link": "https://finance.eastmoney.com/a/202612143954884981.html",
+    "time": "2026-12-14 19:47",
+    "source": "第一财经"
    },
    {
     "title": "京沪深月客流破3亿人次，城轨逐步转向“运营为王”",
@@ -1588,72 +1657,6 @@
     "link": "https://finance.eastmoney.com/a/202612143954866422.html",
     "time": "2026-12-14 19:21",
     "source": "证券日报"
-   },
-   {
-    "title": "中国证监会：支持保险、企业年金等各类中长期资金进一步加大入市力度",
-    "link": "https://finance.eastmoney.com/a/202612143954858069.html",
-    "time": "2026-12-14 19:18",
-    "source": "北京商报"
-   },
-   {
-    "title": "要素市场化配置综合改革试点有望进一步深化拓展",
-    "link": "https://finance.eastmoney.com/a/202612143954858170.html",
-    "time": "2026-12-14 19:14",
-    "source": "上海证券报·中国证券网"
-   },
-   {
-    "title": "18家银行集体被处罚 有银行要求员工每天拨打25通营销电话 打不完就被扣款",
-    "link": "https://finance.eastmoney.com/a/202612143954851162.html",
-    "time": "2026-12-14 19:12",
-    "source": "21世纪经济报道"
-   },
-   {
-    "title": "央行：11月末M2余额361.04万亿元，同比增长7.1%",
-    "link": "https://forex.eastmoney.com/a/202612143954847827.html",
-    "time": "2026-12-14 19:06",
-    "source": "新京报"
-   },
-   {
-    "title": "央行：2026年11月末社会融资规模存量为470.67万亿元，同比增长7%",
-    "link": "https://forex.eastmoney.com/a/202612143954847951.html",
-    "time": "2026-12-14 19:06",
-    "source": "新京报"
-   },
-   {
-    "title": "券商首席联合解读中央经济工作会议：明年关注六大要点",
-    "link": "https://finance.eastmoney.com/a/202612143954858580.html",
-    "time": "2026-12-14 19:03",
-    "source": "央广财经"
-   },
-   {
-    "title": "中国证监会：深入推进公募基金改革，支持各类中长期资金加大入市力度",
-    "link": "https://finance.eastmoney.com/a/202612143954842295.html",
-    "time": "2026-12-14 18:58",
-    "source": "北京商报"
-   },
-   {
-    "title": "山西晋中提升民营经济服务质效 支持专精特新企业发展",
-    "link": "https://finance.eastmoney.com/a/202612143954841733.html",
-    "time": "2026-12-14 18:57",
-    "source": "中国新闻网"
-   },
-   {
-    "title": "湖南江永冬日藠头抢鲜上市 特色产业铺就增收路",
-    "link": "https://finance.eastmoney.com/a/202612143954841557.html",
-    "time": "2026-12-14 18:57",
-    "source": "中国新闻网"
-   },
-   {
-    "title": "商务部印发《国家服务业扩大开放综合试点示范建设第四批最佳实践案例》",
-    "link": "https://finance.eastmoney.com/a/202612143954847528.html",
-    "time": "2026-12-14 18:55",
-    "source": "人民财讯"
-   },
-   {
-    "title": "透视融资结构之变：11月直接融资领先近18个百分点，民企债券融资加快增长",
-    "link": "https://forex.eastmoney.com/a/202612143954841322.html",
-    "time": "2026-12-14 18:54",
-    "source": "第一财经"
    }
   ],
   "官方公告-汇金增持": [],
