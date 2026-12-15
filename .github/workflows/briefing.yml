@@ -5,6 +5,10 @@ on:
     - cron: "0 10 * * *"   # UTC 10:00 = 北京时间 18:00
   workflow_dispatch:
     inputs:
+      force:
+        description: "忽略当日已推送标记（会再发一条，仅供测试）"
+        type: boolean
+        default: false
       dry_run:
         description: "只采集和生成，不发飞书、不归档（用于验证模型与数据）"
         type: boolean
@@ -48,7 +52,10 @@ jobs:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/run.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+        run: >-
+          python scripts/run.py
+          ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+          ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
       - name: 失败告警到飞书
         if: failure()
