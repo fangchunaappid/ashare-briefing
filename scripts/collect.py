@@ -16,6 +16,7 @@
 import json
 import os
 import re
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -25,11 +26,16 @@ from xml.etree import ElementTree as ET
 
 import requests
 
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+
+import history  # noqa: E402
+
 TZ = timezone(timedelta(hours=8))
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 DATA_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SNAPSHOT_PATH = os.path.join(DATA_DIR, "output", "etf_shares.json")
 
 # 国家队常用宽基 ETF：(腾讯代码, 基金代码, 东财 secid)
 NATIONAL_ETFS = [("sh510300", "510300", "1.510300"), ("sh510500", "510500", "1.510500"),
@@ -498,30 +504,7 @@ def cninfo_announcements(searchkey, days=3, n=8):
 
 # ---------------------------------------------------------------- ETF 份额快照
 def load_snapshot():
-    try:
-        with open(SNAPSHOT_PATH, encoding="utf-8") as handle:
-            return json.load(handle)
-    except Exception:
-        return {}
-
-
-def save_snapshot(etfs):
-    snapshot = {}
-    for row in etfs or []:
-        if row.get("fund_total_shares") and row.get("fund_shares_date"):
-            snapshot[row["_code"]] = {
-                "shares": row["fund_total_shares"],
-                "date": row["fund_shares_date"],
-                "name": row.get("name"),
-            }
-    try:
-        os.makedirs(os.path.dirname(SNAPSHOT_PATH), exist_ok=True)
-        with open(SNAPSHOT_PATH, "w", encoding="utf-8") as handle:
-            json.dump(snapshot, handle, ensure_ascii=False, indent=1)
-        return True
-    except Exception as error:  # noqa: BLE001
-        print("[快照] 写入失败:", error)
-        return False
+    return history.load_etf_snapshot()
 
 
 # ---------------------------------------------------------------- 主采集
@@ -529,7 +512,7 @@ def collect():
     today = datetime.now(TZ).strftime("%Y-%m-%d")
     data = {"date": today, "fetch_time": datetime.now(TZ).isoformat(), "status": {}}
     previous = load_snapshot()
-    print("[快照] 已加载 ETF 份额历史快照（%d 只）" % len(previous))
+    print("[快照] 已加载 data 分支 ETF 份额快照（%d 只）" % len(previous))
 
     def status(name, ok, note=""):
         data["status"][name] = ("ok" if ok else "失败") + (("(%s)" % note) if note else "")
@@ -801,9 +784,6 @@ def collect():
         news["官方公告-份额变动"] = []
         status("公告-份额变动(巨潮)", False, str(error)[:60])
     data["news"] = news
-
-    if data.get("国家队宽基ETF") and save_snapshot(data["国家队宽基ETF"]):
-        data["status"]["ETF份额快照"] = "ok"
 
     return data
 

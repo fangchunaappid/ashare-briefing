@@ -5,10 +5,6 @@ on:
     - cron: "0 10 * * *"   # UTC 10:00 = 北京时间 18:00
   workflow_dispatch:
     inputs:
-      force:
-        description: "忽略当日已推送标记（会再发一条，仅供测试）"
-        type: boolean
-        default: false
       dry_run:
         description: "只采集和生成，不发飞书、不归档（用于验证模型与数据）"
         type: boolean
@@ -34,44 +30,18 @@ jobs:
         id: bjdate
         run: echo "date=$(TZ=Asia/Shanghai date +%F)" >> "$GITHUB_OUTPUT"
 
-      - name: 恢复当日已推送标记
-        id: marker
-        uses: actions/cache@v4
-        with:
-          path: output/sent_marker
-          key: briefing-sent-${{ steps.bjdate.outputs.date }}
-
-      - name: 已推送则跳过
-        id: check
-        run: |
-          if [ -f output/sent_marker ] && [ "${{ github.event.inputs.force }}" != "true" ] && [ "${{ github.event.inputs.dry_run }}" != "true" ]; then
-            echo "今日已推送（$(cat output/sent_marker)），跳过。"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: 恢复 ETF 份额快照
-        if: steps.check.outputs.skip != 'true'
-        uses: actions/cache@v4
-        with:
-          path: output/etf_shares.json
-          key: etf-shares-${{ steps.bjdate.outputs.date }}-${{ github.run_id }}
-          restore-keys: |
-            etf-shares-
-
       - name: Setup Python
-        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: 安装依赖
-        if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
+      - name: 离线单元测试
+        run: pip install pytest -q && python -m pytest tests/ -q
+
       - name: 采集 + 生成 + 推送 + 归档
-        if: steps.check.outputs.skip != 'true'
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -80,16 +50,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/run.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
 
-      - name: 保存 ETF 份额快照
-        if: always() && steps.check.outputs.skip != 'true'
-        uses: actions/cache@v4
-        with:
-          path: output/etf_shares.json
-          key: etf-shares-${{ steps.bjdate.outputs.date }}-${{ github.run_id }}
-
-      - name: 保存当日已推送标记
-        if: always() && steps.check.outputs.skip != 'true' && hashFiles('output/sent_marker') != ''
-        uses: actions/cache@v4
-        with:
-          path: output/sent_marker
-          key: briefing-sent-${{ steps.bjdate.outputs.date }}
+      - name: 失败告警到飞书
+        if: failure()
+        env:
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_JOB: ${{ github.job }}
+        run: |
+          python scripts/notify.py < /dev/null || true

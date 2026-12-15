@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""通过 GitHub REST API 把 data.json 归档到 data 分支 data/{date}.json。
+"""通过 GitHub REST API 把 data.json + brief.md 归档到 data 分支。
 
 workflow 里已有 contents: write 权限，用内置 GITHUB_TOKEN（GitHub App 临时令牌）。
 不再在运行目录里 git checkout data，避免工作区文件冲突导致任务失败。
@@ -47,7 +47,7 @@ def _ensure_branch(repo, token):
         return ref["object"]["sha"]
 
 
-def archive(data_path, date):
+def archive(data_path, date, brief_path=None):
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     if not repo or not token:
@@ -58,15 +58,21 @@ def archive(data_path, date):
         commit = _request("GET", "/repos/%s/git/commits/%s" % (repo, branch_sha), token)
         tree_sha = commit["tree"]["sha"]
 
-        with open(data_path, "rb") as handle:
-            raw = handle.read()
-        blob = _request("POST", "/repos/%s/git/blobs" % repo, token,
-                        json={"content": base64.b64encode(raw).decode("ascii"), "encoding": "base64"})
-        path = "data/%s.json" % date
+        tree_items = []
+        for path, source in (("data/%s.json" % date, data_path),
+                             ("data/%s.brief.md" % date, brief_path)):
+            if not source or not os.path.exists(source):
+                continue
+            with open(source, "rb") as handle:
+                raw = handle.read()
+            blob = _request("POST", "/repos/%s/git/blobs" % repo, token,
+                            json={"content": base64.b64encode(raw).decode("ascii"), "encoding": "base64"})
+            tree_items.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
+        if not tree_items:
+            print("[归档] 无可归档文件")
+            return False
         tree = _request("POST", "/repos/%s/git/trees" % repo, token, json={
-            "base_tree": tree_sha,
-            "tree": [{"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]}],
-        })
+            "base_tree": tree_sha, "tree": tree_items})
         new_commit = _request("POST", "/repos/%s/git/commits" % repo, token, json={
             "message": "chore(data): 归档 %s 收盘数据" % date,
             "tree": tree["sha"],
@@ -77,7 +83,7 @@ def archive(data_path, date):
             try:
                 _request("PATCH", "/repos/%s/git/refs/heads/data" % repo, token,
                          json={"sha": new_commit["sha"], "force": False})
-                print("[归档] 已提交 %s 到 data 分支（%s）" % (path, new_commit["sha"][:8]))
+                print("[归档] 已提交 %d 个文件到 data 分支（%s）" % (len(tree_items), new_commit["sha"][:8]))
                 return True
             except Exception as error:  # noqa: BLE001
                 last = error
@@ -91,5 +97,6 @@ def archive(data_path, date):
 
 if __name__ == "__main__":
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    ok = archive(os.path.join(root, "data.json"), time.strftime("%Y-%m-%d"))
+    ok = archive(os.path.join(root, "data.json"), time.strftime("%Y-%m-%d"),
+                 os.path.join(root, "brief.md"))
     print("归档结果:", ok)

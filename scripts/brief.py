@@ -3,6 +3,7 @@
 """生成 A 股收盘简报：优先 LLM，失败时用结构化模板兜底。"""
 import json
 import os
+import re
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -124,6 +125,77 @@ def _pct(value):
 def _link(item):
     url = (item.get("link") or item.get("url") or "").strip()
     return (" <%s>" % url) if url else ""
+
+
+def _extract_numbers(text):
+    """从简报中提取候选数值（跳过编号、日期、百分比前后缀噪声）。"""
+    numbers = set()
+    for match in re.finditer(r"(?<![\d.])(\d{1,8}(?:\.\d{1,4})?)(?![\d.])", text):
+        value = match.group(1)
+        if "." in value:
+            numbers.add(float(value))
+        else:
+            numbers.add(int(value))
+    return numbers
+
+
+def _collect_reference_numbers(data, payload_text):
+    """从输入 payload JSON 中收集所有出现过的数值，作为合法数字白名单。"""
+    numbers = set()
+    for match in re.finditer(r"(?<![\d.])(\d{1,14}(?:\.\d{1,8})?)(?![\d.])", payload_text):
+        raw = match.group(1)
+        try:
+            numbers.add(float(raw))
+        except ValueError:  # noqa: PERF203
+            continue
+        if "." not in raw:
+            numbers.add(int(raw))
+    return numbers
+
+
+def verify_numbers(text, data):
+    """防幻觉校验：简报中出现的数字必须能在输入 payload 的 JSON 里找到。
+
+    返回 (通过, 原因)。编号/日期类数字已排除；白名单只基于实际传入的 payload。
+    """
+    payload = build_payload(data)
+    payload_text = json.dumps(payload, ensure_ascii=False)
+    allowed = _collect_reference_numbers(data, payload_text)
+    if not allowed:
+        return True, "payload 无数字可比对"
+    # 简报正文里去掉行首编号 "12. " 再提取
+    body = "\n".join(re.sub(r"^\s*\d+\.\s*", "", line) for line in text.splitlines())
+    body = re.sub(r"【(20\d{2})-(\d{2})-(\d{2})[^】]*】", "", body)
+    suspicious = []
+    for number in sorted(_extract_numbers(body)):
+        if number in allowed:
+            continue
+        # 容忍 LLM 对数字做合理舍入（±0.05 内匹配某个白名单数）
+        if any(abs(number - float(value)) <= 0.05 for value in allowed):
+            continue
+        suspicious.append(number)
+    if len(suspicious) > 3:
+        return False, "过多未在数据中出现的数字: %s" % suspicious[:8]
+    if suspicious:
+        print("[校验] 疑似编造数字（容忍≤3 个，通过）:", suspicious[:8])
+    return True, "ok"
+
+
+def filter_seen_news(data, seen_links):
+    """过滤已推送过的新闻链接（跨日去重）。seen_links 为历史链接集合。"""
+    if not seen_links:
+        return data
+    news = data.get("news")
+    if not news:
+        return data
+    filtered = {}
+    for topic, items in news.items():
+        kept = [item for item in (items or [])
+                if (item.get("link") or item.get("url") or "") not in seen_links]
+        filtered[topic] = kept
+    out = dict(data)
+    out["news"] = filtered
+    return out
 
 
 def fallback_brief(data):
@@ -278,6 +350,11 @@ def generate(data):
         if len(lines) < 3:
             raise RuntimeError("LLM 返回内容过短")
         print("[LLM] 简报生成成功（%d 行）" % len(lines))
+        ok, reason = verify_numbers(text, data)
+        if not ok:
+            print("[校验] LLM 简报未通过数字校验（%s），改用模板" % reason)
+            text = fallback_brief(data)
+            print("[模板] 已生成 %d 条要点" % len(text.splitlines()))
         return text
     except Exception as error:  # noqa: BLE001
         print("[LLM] 生成失败，改用模板：", error)

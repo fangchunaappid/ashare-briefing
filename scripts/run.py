@@ -20,6 +20,7 @@ sys.path.insert(0, SCRIPT_DIR)
 import archive  # noqa: E402
 import brief  # noqa: E402
 import collect  # noqa: E402
+import history  # noqa: E402
 import push  # noqa: E402
 
 
@@ -33,9 +34,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true", help="不推送、不归档")
     parser.add_argument("--no-llm", action="store_true", help="跳过 LLM，用模板简报")
+    parser.add_argument("--force", action="store_true", help="忽略当日已推送标记，强制再推一次")
     args = parser.parse_args()
 
     print("== 1/4 采集数据并校验交易日 ==")
+    if not args.dry_run and not args.force and history.already_sent(time.strftime("%Y-%m-%d")):
+        print("今日已推送（data 分支已存在当日数据），跳过。")
+        return 0
     data = collect.collect()
     print("数据源状态:", json.dumps(data.get("status", {}), ensure_ascii=False, indent=1))
     data_path = os.path.join(ROOT, "data.json")
@@ -47,6 +52,11 @@ def main():
         return 0
 
     print("== 2/4 生成简报 ==")
+    if not args.no_llm:
+        seen = set(history.load_pushed_news().get("links") or [])
+        if seen:
+            print("[去重] 历史已推新闻链接 %d 条" % len(seen))
+            data = brief.filter_seen_news(data, seen)
     text = brief.fallback_brief(data) if args.no_llm else brief.generate(data)
     brief_path = os.path.join(ROOT, "brief.md")
     write_text(brief_path, text)
@@ -64,15 +74,21 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     if not result.get("ok"):
         return 1
-    # 推送成功才写“当日已推送”标记，workflow 会把它存入 Actions Cache 供当天去重
-    marker = os.path.join(ROOT, "output", "sent_marker")
-    os.makedirs(os.path.dirname(marker), exist_ok=True)
-    with open(marker, "w") as handle:
-        handle.write(time.strftime("%Y-%m-%d %H:%M:%S %z"))
     print("推送成功：%d 条消息全部发送。" % result.get("total_chunks", 1))
 
     print("== 4/4 归档数据 ==")
-    archive.archive(data_path, data.get("date") or time.strftime("%Y-%m-%d"))
+    archive.archive(data_path, data.get("date") or time.strftime("%Y-%m-%d"), brief_path)
+    print("== 附加：更新已推送新闻链接 ==")
+    links = []
+    for topic, items in (data.get("news") or {}).items():
+        for item in items or []:
+            link = (item.get("link") or item.get("url") or "").strip()
+            if link:
+                links.append(link)
+    if links:
+        history.save_pushed_news(links)
+    if data.get("国家队宽基ETF"):
+        history.save_etf_snapshot(data["国家队宽基ETF"])
     return 0
 
 
