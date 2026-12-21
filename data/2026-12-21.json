@@ -1,0 +1,1673 @@
+{
+ "date": "2026-12-21",
+ "fetch_time": "2026-12-21T17:20:40.302093+08:00",
+ "status": {
+  "交易日校验": "ok",
+  "指数行情": "ok",
+  "板块数据": "ok",
+  "个股榜": "ok",
+  "大盘资金": "ok",
+  "宽基ETF": "ok",
+  "沪铝期价": "ok",
+  "LME铝": "ok",
+  "铝个股": "ok",
+  "沪铝库存(99qh)": "ok(最新 2026-12-18)",
+  "新闻-A股收盘": "ok",
+  "新闻-国家队": "ok",
+  "新闻-电解铝库存": "ok",
+  "新闻-氧化铝": "ok",
+  "新闻-电解铝产能": "ok",
+  "新闻-铝板块": "ok",
+  "新浪7x24": "ok",
+  "新浪滚动": "ok",
+  "公告": "ok",
+  "东财滚动": "ok",
+  "公告-汇金(巨潮)": "ok(近3日无相关公告)",
+  "公告-份额变动(巨潮)": "ok(近3日无相关公告)"
+ },
+ "index_kline_tail": [
+  [
+   "2026-12-14",
+   517912118.0
+  ],
+  [
+   "2026-12-15",
+   442483357.0
+  ],
+  [
+   "2026-12-16",
+   413067795.0
+  ],
+  [
+   "2026-12-17",
+   390367016.0
+  ],
+  [
+   "2026-12-18",
+   423009350.0
+  ],
+  [
+   "2026-12-21",
+   414757263.0
+  ]
+ ],
+ "trading_day": true,
+ "indices": {
+  "上证指数": {
+   "name": "上证指数",
+   "price": 3624.26,
+   "prev_close": 3619.74,
+   "open": 3613.73,
+   "change": 4.52,
+   "change_pct": 0.12,
+   "high": 3635.61,
+   "low": 3613.73,
+   "amount_yuan": 616421182608.0,
+   "amount_yi": 6164.2,
+   "volume_ratio": 0.95,
+   "quote_time": "20261221161427"
+  },
+  "深证成指": {
+   "name": "深证成指",
+   "price": 10833.03,
+   "prev_close": 10722.55,
+   "open": 10740.12,
+   "change": 110.48,
+   "change_pct": 1.03,
+   "high": 10880.44,
+   "low": 10740.12,
+   "amount_yuan": 743466137038.0,
+   "amount_yi": 7434.7,
+   "volume_ratio": 1.05,
+   "quote_time": "20261221161433"
+  },
+  "创业板指": {
+   "name": "创业板指",
+   "price": 2365.32,
+   "prev_close": 2338.39,
+   "open": 2343.98,
+   "change": 26.93,
+   "change_pct": 1.15,
+   "high": 2383.01,
+   "low": 2343.66,
+   "amount_yuan": 342669697288.0,
+   "amount_yi": 3426.7,
+   "volume_ratio": 1.15,
+   "quote_time": "20261221161448"
+  }
+ },
+ "两市成交额_元": 1359887319646.0,
+ "两市成交额_亿": 13599,
+ "两市成交额_万亿": 1.36,
+ "行业板块领涨": [
+  {
+   "name": "横向通用软件",
+   "change_pct": 10.06,
+   "main_inflow_yuan": 3318677984.0,
+   "main_inflow_yi": 33.2,
+   "leader_stock": "吉大正元",
+   "leader_change_pct": 9.99
+  },
+  {
+   "name": "软件开发",
+   "change_pct": 6.87,
+   "main_inflow_yuan": 5159718144.0,
+   "main_inflow_yi": 51.6,
+   "leader_stock": "吉大正元",
+   "leader_change_pct": 9.99
+  },
+  {
+   "name": "视频媒体",
+   "change_pct": 6.68,
+   "main_inflow_yuan": 154936294.0,
+   "main_inflow_yi": 1.5,
+   "leader_stock": "芒果超媒",
+   "leader_change_pct": 6.68
+  },
+  {
+   "name": "影视动漫制作",
+   "change_pct": 6.21,
+   "main_inflow_yuan": 390125584.0,
+   "main_inflow_yi": 3.9,
+   "leader_stock": "上海电影",
+   "leader_change_pct": 10.0
+  },
+  {
+   "name": "医疗研发外包",
+   "change_pct": 6.11,
+   "main_inflow_yuan": 833917408.0,
+   "main_inflow_yi": 8.3,
+   "leader_stock": "皓元医药",
+   "leader_change_pct": 20.0
+  },
+  {
+   "name": "诊断服务",
+   "change_pct": 5.82,
+   "main_inflow_yuan": 91322629.0,
+   "main_inflow_yi": 0.9,
+   "leader_stock": "迪安诊断",
+   "leader_change_pct": 10.41
+  },
+  {
+   "name": "图片媒体",
+   "change_pct": 5.81,
+   "main_inflow_yuan": 23037993.0,
+   "main_inflow_yi": 0.2,
+   "leader_stock": "视觉中国",
+   "leader_change_pct": 5.81
+  },
+  {
+   "name": "门户网站",
+   "change_pct": 5.8,
+   "main_inflow_yuan": 529306864.0,
+   "main_inflow_yi": 5.3,
+   "leader_stock": "昆仑万维",
+   "leader_change_pct": 9.04
+  }
+ ],
+ "行业板块领跌": [
+  {
+   "name": "综合电商",
+   "change_pct": -4.84,
+   "main_inflow_yuan": -39137873.0,
+   "main_inflow_yi": -0.4,
+   "leader_stock": "国联股份",
+   "leader_change_pct": 0.12
+  },
+  {
+   "name": "火电设备",
+   "change_pct": -2.97,
+   "main_inflow_yuan": -12399628.0,
+   "main_inflow_yi": -0.1,
+   "leader_stock": "西子洁能",
+   "leader_change_pct": 2.21
+  },
+  {
+   "name": "涂料",
+   "change_pct": -2.51,
+   "main_inflow_yuan": -2301524.0,
+   "main_inflow_yi": -0.0,
+   "leader_stock": "三棵树",
+   "leader_change_pct": -0.95
+  },
+  {
+   "name": "黄金",
+   "change_pct": -2.23,
+   "main_inflow_yuan": -1340821648.0,
+   "main_inflow_yi": -13.4,
+   "leader_stock": "晓程科技",
+   "leader_change_pct": -0.51
+  },
+  {
+   "name": "贵金属",
+   "change_pct": -2.0,
+   "main_inflow_yuan": -1396194576.0,
+   "main_inflow_yi": -14.0,
+   "leader_stock": "湖南白银",
+   "leader_change_pct": -0.43
+  },
+  {
+   "name": "核力发电",
+   "change_pct": -1.91,
+   "main_inflow_yuan": -106013696.0,
+   "main_inflow_yi": -1.1,
+   "leader_stock": "电投产融",
+   "leader_change_pct": -0.22
+  },
+  {
+   "name": "医美服务",
+   "change_pct": -1.57,
+   "main_inflow_yuan": -12802019.0,
+   "main_inflow_yi": -0.1,
+   "leader_stock": "朗姿股份",
+   "leader_change_pct": -0.95
+  },
+  {
+   "name": "国有大型银行Ⅲ",
+   "change_pct": -1.19,
+   "main_inflow_yuan": -834304592.0,
+   "main_inflow_yi": -8.3,
+   "leader_stock": "交通银行",
+   "leader_change_pct": -1.05
+  }
+ ],
+ "概念板块领涨": [
+  {
+   "name": "数据安全",
+   "change_pct": 8.45,
+   "main_inflow_yuan": 4870401280.0,
+   "main_inflow_yi": 48.7,
+   "leader_stock": "吉大正元",
+   "leader_change_pct": 9.99
+  },
+  {
+   "name": "MLOps概念",
+   "change_pct": 8.11,
+   "main_inflow_yuan": 811812976.0,
+   "main_inflow_yi": 8.1,
+   "leader_stock": "宇信科技",
+   "leader_change_pct": 19.98
+  },
+  {
+   "name": "VPN",
+   "change_pct": 7.96,
+   "main_inflow_yuan": 1117436496.0,
+   "main_inflow_yi": 11.2,
+   "leader_stock": "天威视讯",
+   "leader_change_pct": 10.0
+  },
+  {
+   "name": "电子身份证",
+   "change_pct": 7.6,
+   "main_inflow_yuan": 2101757104.0,
+   "main_inflow_yi": 21.0,
+   "leader_stock": "三未信安",
+   "leader_change_pct": 20.0
+  },
+  {
+   "name": "Kimi概念",
+   "change_pct": 7.54,
+   "main_inflow_yuan": 1795243392.0,
+   "main_inflow_yi": 18.0,
+   "leader_stock": "亚信集团",
+   "leader_change_pct": 20.03
+  },
+  {
+   "name": "华为欧拉",
+   "change_pct": 7.28,
+   "main_inflow_yuan": 1070597360.0,
+   "main_inflow_yi": 10.7,
+   "leader_stock": "宇信科技",
+   "leader_change_pct": 19.98
+  },
+  {
+   "name": "数字水印",
+   "change_pct": 6.64,
+   "main_inflow_yuan": 1885197360.0,
+   "main_inflow_yi": 18.9,
+   "leader_stock": "吉大正元",
+   "leader_change_pct": 9.99
+  },
+  {
+   "name": "网络安全",
+   "change_pct": 6.53,
+   "main_inflow_yuan": 6945620736.0,
+   "main_inflow_yi": 69.5,
+   "leader_stock": "海能达",
+   "leader_change_pct": 10.05
+  }
+ ],
+ "涨幅榜": [
+  {
+   "code": "920953",
+   "name": "国子软件",
+   "price": 26.18,
+   "change_pct": 22.91,
+   "volume": 105320.0,
+   "amount_yuan": 268736579.08,
+   "amount_yi": 2.7
+  },
+  {
+   "code": "300465",
+   "name": "高伟达",
+   "price": 11.8,
+   "change_pct": 20.04,
+   "volume": 520849.0,
+   "amount_yuan": 573699026.66,
+   "amount_yi": 5.7
+  },
+  {
+   "code": "300921",
+   "name": "南凌科技",
+   "price": 16.06,
+   "change_pct": 20.03,
+   "volume": 402017.0,
+   "amount_yuan": 602901002.48,
+   "amount_yi": 6.0
+  },
+  {
+   "code": "688225",
+   "name": "亚信集团",
+   "price": 17.86,
+   "change_pct": 20.03,
+   "volume": 219252.0,
+   "amount_yuan": 376986505.0,
+   "amount_yi": 3.8
+  },
+  {
+   "code": "688023",
+   "name": "安恒信息",
+   "price": 55.66,
+   "change_pct": 20.01,
+   "volume": 73751.0,
+   "amount_yuan": 401182191.0,
+   "amount_yi": 4.0
+  },
+  {
+   "code": "688489",
+   "name": "三未信安",
+   "price": 55.8,
+   "change_pct": 20.0,
+   "volume": 85900.0,
+   "amount_yuan": 469922832.0,
+   "amount_yi": 4.7
+  },
+  {
+   "code": "688137",
+   "name": "近岸蛋白",
+   "price": 126.24,
+   "change_pct": 20.0,
+   "volume": 99234.0,
+   "amount_yuan": 1155332490.0,
+   "amount_yi": 11.6
+  },
+  {
+   "code": "688131",
+   "name": "皓元医药",
+   "price": 108.6,
+   "change_pct": 20.0,
+   "volume": 146810.0,
+   "amount_yuan": 1533966378.0,
+   "amount_yi": 15.3
+  },
+  {
+   "code": "300229",
+   "name": "拓尔思",
+   "price": 14.64,
+   "change_pct": 20.0,
+   "volume": 855047.0,
+   "amount_yuan": 1190872446.67,
+   "amount_yi": 11.9
+  },
+  {
+   "code": "301047",
+   "name": "义翘神州",
+   "price": 103.57,
+   "change_pct": 20.0,
+   "volume": 81000.0,
+   "amount_yuan": 784400051.91,
+   "amount_yi": 7.8
+  }
+ ],
+ "成交额榜": [
+  {
+   "code": "300308",
+   "name": "中际旭创",
+   "price": 445.58,
+   "change_pct": -1.42,
+   "volume": 224109.0,
+   "amount_yuan": 10078598941.14,
+   "amount_yi": 100.8
+  },
+  {
+   "code": "300502",
+   "name": "新易盛",
+   "price": 195.5,
+   "change_pct": -1.01,
+   "volume": 453209.0,
+   "amount_yuan": 8949939601.51,
+   "amount_yi": 89.5
+  },
+  {
+   "code": "688825",
+   "name": "长鑫科技",
+   "price": 40.5,
+   "change_pct": -2.13,
+   "volume": 1946853.0,
+   "amount_yuan": 7859582586.0,
+   "amount_yi": 78.6
+  },
+  {
+   "code": "300750",
+   "name": "宁德时代",
+   "price": 208.8,
+   "change_pct": 1.7,
+   "volume": 369333.0,
+   "amount_yuan": 7662524387.9,
+   "amount_yi": 76.6
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "price": 29.65,
+   "change_pct": 7.54,
+   "volume": 2261562.0,
+   "amount_yuan": 6589137650.61,
+   "amount_yi": 65.9
+  },
+  {
+   "code": "688256",
+   "name": "寒武纪",
+   "price": 916.45,
+   "change_pct": -2.51,
+   "volume": 68996.0,
+   "amount_yuan": 6383770145.0,
+   "amount_yi": 63.8
+  },
+  {
+   "code": "002384",
+   "name": "东山精密",
+   "price": 78.21,
+   "change_pct": -0.27,
+   "volume": 777742.0,
+   "amount_yuan": 6083461738.12,
+   "amount_yi": 60.8
+  },
+  {
+   "code": "300394",
+   "name": "天孚通信",
+   "price": 152.55,
+   "change_pct": 1.03,
+   "volume": 363405.0,
+   "amount_yuan": 5499747774.41,
+   "amount_yi": 55.0
+  },
+  {
+   "code": "688795",
+   "name": "摩尔线程-U",
+   "price": 352.01,
+   "change_pct": 5.26,
+   "volume": 147863.0,
+   "amount_yuan": 5245454382.0,
+   "amount_yi": 52.5
+  },
+  {
+   "code": "603893",
+   "name": "瑞芯微",
+   "price": 241.58,
+   "change_pct": 2.78,
+   "volume": 215231.0,
+   "amount_yuan": 5231529210.0,
+   "amount_yi": 52.3
+  }
+ ],
+ "大盘资金与涨跌家数": [
+  {
+   "name": "上证指数",
+   "main_inflow_yuan": 3191723008.0,
+   "main_inflow_yi": 31.9,
+   "advancers": 1884.0,
+   "decliners": 423.0,
+   "flat": 46.0
+  },
+  {
+   "name": "深证成指",
+   "main_inflow_yuan": 18500228352.0,
+   "main_inflow_yi": 185.0,
+   "advancers": 2547.0,
+   "decliners": 343.0,
+   "flat": 49.0
+  }
+ ],
+ "国家队宽基ETF": [
+  {
+   "name": "沪深300ETF华泰柏瑞",
+   "price": 4.065,
+   "prev_close": 4.078,
+   "open": 4.074,
+   "change": -0.013,
+   "change_pct": -0.32,
+   "high": 4.09,
+   "low": 4.063,
+   "amount_yuan": 4621138612.0,
+   "amount_yi": 46.2,
+   "volume_ratio": 0.71,
+   "quote_time": "20261221161442",
+   "_code": "510300",
+   "today_volume": 11342234.0,
+   "prev_avg_volume": 15158254.17,
+   "volume_spike_ratio": 0.75,
+   "fund_total_shares": 63490087680.0,
+   "fund_total_shares_yi": 634.9,
+   "fund_shares_date": "2026-12-21",
+   "_shares_src": "东财",
+   "fund_total_shares_prev": 59932387584.0,
+   "fund_share_change": 3557700096.0,
+   "fund_share_change_from": "2026-12-18"
+  },
+  {
+   "name": "中证500ETF南方",
+   "price": 6.608,
+   "prev_close": 6.517,
+   "open": 6.525,
+   "change": 0.091,
+   "change_pct": 1.4,
+   "high": 6.655,
+   "low": 6.52,
+   "amount_yuan": 4665869112.0,
+   "amount_yi": 46.7,
+   "volume_ratio": 1.43,
+   "quote_time": "20261221161457",
+   "_code": "510500",
+   "today_volume": 7069518.0,
+   "prev_avg_volume": 5127532.83,
+   "volume_spike_ratio": 1.38,
+   "fund_total_shares": 14799368704.0,
+   "fund_total_shares_yi": 147.99,
+   "fund_shares_date": "2026-12-21",
+   "_shares_src": "东财",
+   "fund_total_shares_prev": 14562568704.0,
+   "fund_share_change": 236800000.0,
+   "fund_share_change_from": "2026-12-18"
+  },
+  {
+   "name": "上证50ETF华夏",
+   "price": 2.843,
+   "prev_close": 2.856,
+   "open": 2.854,
+   "change": -0.013,
+   "change_pct": -0.46,
+   "high": 2.869,
+   "low": 2.843,
+   "amount_yuan": 1796910364.0,
+   "amount_yi": 18.0,
+   "volume_ratio": 1.29,
+   "quote_time": "20261221161453",
+   "_code": "510050",
+   "today_volume": 6290524.0,
+   "prev_avg_volume": 5310144.67,
+   "volume_spike_ratio": 1.18,
+   "fund_total_shares": 25191666688.0,
+   "fund_total_shares_yi": 251.92,
+   "fund_shares_date": "2026-12-21",
+   "_shares_src": "东财",
+   "fund_total_shares_prev": 25007166720.0,
+   "fund_share_change": 184499968.0,
+   "fund_share_change_from": "2026-12-18"
+  },
+  {
+   "name": "中证1000ETF南方",
+   "price": 2.551,
+   "prev_close": 2.5,
+   "open": 2.506,
+   "change": 0.051,
+   "change_pct": 2.04,
+   "high": 2.574,
+   "low": 2.503,
+   "amount_yuan": 3978388642.0,
+   "amount_yi": 39.8,
+   "volume_ratio": 1.15,
+   "quote_time": "20261221161453",
+   "_code": "512100",
+   "today_volume": 15636949.0,
+   "prev_avg_volume": 14121413.17,
+   "volume_spike_ratio": 1.11,
+   "fund_total_shares": 32569217536.0,
+   "fund_total_shares_yi": 325.69,
+   "fund_shares_date": "2026-12-21",
+   "_shares_src": "东财",
+   "fund_total_shares_prev": 33011217664.0,
+   "fund_share_change": -442000128.0,
+   "fund_share_change_from": "2026-12-18"
+  }
+ ],
+ "沪铝主力": {
+  "name": "沪铝主连",
+  "price": 19190.0,
+  "prev_close": 19025.0,
+  "change_pct": 0.16,
+  "volume": 261454.0,
+  "amount": 25055263050.0
+ },
+ "LME铝": {
+  "name": "综合铝03",
+  "price": 2708.0,
+  "prev_close": 2741.0,
+  "change_pct": -0.82,
+  "volume": 6073.0,
+  "amount": null,
+  "source": "eastmoney"
+ },
+ "铝板块个股": [
+  {
+   "name": "中国铝业",
+   "price": 7.73,
+   "prev_close": 7.84,
+   "open": 7.8,
+   "change": -0.11,
+   "change_pct": -1.4,
+   "high": 7.86,
+   "low": 7.71,
+   "amount_yuan": 801634186.0,
+   "amount_yi": 8.0,
+   "volume_ratio": 1.16,
+   "quote_time": "20261221161458"
+  },
+  {
+   "name": "云铝股份",
+   "price": 20.17,
+   "prev_close": 20.22,
+   "open": 20.22,
+   "change": -0.05,
+   "change_pct": -0.25,
+   "high": 20.45,
+   "low": 20.08,
+   "amount_yuan": 476117716.0,
+   "amount_yi": 4.8,
+   "volume_ratio": 0.87,
+   "quote_time": "20261221161445"
+  },
+  {
+   "name": "神火股份",
+   "price": 21.24,
+   "prev_close": 21.49,
+   "open": 21.5,
+   "change": -0.25,
+   "change_pct": -1.16,
+   "high": 21.64,
+   "low": 21.19,
+   "amount_yuan": 449922812.0,
+   "amount_yi": 4.5,
+   "volume_ratio": 0.81,
+   "quote_time": "20261221161424"
+  },
+  {
+   "name": "天山铝业",
+   "price": 10.32,
+   "prev_close": 10.35,
+   "open": 10.35,
+   "change": -0.03,
+   "change_pct": -0.29,
+   "high": 10.47,
+   "low": 10.24,
+   "amount_yuan": 437709149.0,
+   "amount_yi": 4.4,
+   "volume_ratio": 0.84,
+   "quote_time": "20261221161445"
+  }
+ ],
+ "库存数据": {
+  "沪铝库存_99qh": [
+   {
+    "date": "2026-12-18",
+    "close": 19025.0,
+    "stock": 26624.0
+   },
+   {
+    "date": "2026-12-11",
+    "close": 19225.0,
+    "stock": 26403.0
+   },
+   {
+    "date": "2026-12-04",
+    "close": 20975.0,
+    "stock": 27025.0
+   },
+   {
+    "date": "2026-11-27",
+    "close": 21510.0,
+    "stock": 27225.0
+   },
+   {
+    "date": "2026-11-20",
+    "close": 21535.0,
+    "stock": 32470.0
+   },
+   {
+    "date": "2026-11-13",
+    "close": 22610.0,
+    "stock": 45336.0
+   }
+  ]
+ },
+ "news": {
+  "A股收盘": [
+   {
+    "title": "A股收盘沪指涨0.10%创业板指跌1.19% 海南自贸概念十余股涨停",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15MEJZSnpGU0JUWDRLYzE5SmxtSzdpa2NKM0hITlpFRUZSYUJUV1NoZFp5Umlwdm9aN19UUVVLZlR5SlExc0ZnOE9sMWFDQQ?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 08:15:12 GMT",
+    "source": "观点网"
+   },
+   {
+    "title": "A股收盘：创业板指高开低走跌超1%，全市场超3700只个股下跌，海南自贸、旅游酒店概念活跃，房地产、人形机器人概念领跌",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVp4VEVVY3NkaGQxOUtNSmJSVUxPZjJVSHdmbElRZjBpZTRWblFsdEVZenZYMVdCVHZuLXhROG5UZWpUM2NPdXctbXMwQ2ZweHhSNDA5eWZZVC1nYTZENWtBNVpfT3BJUTZTcE1JaXBJelUwTXJlbzh1cmU4MTYwY2tsVEJXQVJ0empCNA?oc=5",
+    "pubDate": "Fri, 18 Dec 2026 07:30:00 GMT",
+    "source": "21财经"
+   },
+   {
+    "title": "【A股收盘】A股全天低开低走沪指跌2.03% 半导体、消费电子等板块跌幅居前_滚动新闻",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ib3l3cGhuekJjamhLSHZzM0xIZThDcUMteThocmZ3OGRDcTdhdEVLR1duZmNOdE9TMW5kT0hwd0d3bFJPWTR0TThSZl93T3J5YkdOLTBsRjF3bXNGZVFRMEF3T1Q?oc=5",
+    "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "source": "证券之星"
+   },
+   {
+    "title": "A股收盘｜沪指跌0.14% 光刻机板块活跃",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqQlEwbFItdkhFX1lDUDdxcEZrZEx1TkJNSzRkTk5CYm5kdUxkMk9DaVhId1RrMzl3ek56ZlM3RVAwOWFVNXdGOGNBX2g3RVhMd0pNVUZJSmtEcjE0MkJza2pJeEFCenJCdTYzVXBjaWZKNFA4SlpTbg?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 07:10:10 GMT",
+    "source": "新浪财经"
+   },
+   {
+    "title": "A股收盘 | 三大指数涨跌分化，沪指涨0.12%，人形机器人概念领涨",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DNUE2b3JKMDczZXRzc3lTcExEUXZKdllSalo5UXdycERlcVp5OC1GQ1ktZ0J3VXVPeENBeklmVmJvXzdYOXpZMlFBaUhsU2t0cVJhWXdhaWNxSktLRGl3ZA?oc=5",
+    "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+    "source": "东方财富网"
+   },
+   {
+    "title": "A股三大指数集体反弹，沪指半日上涨0.13%",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56WDhfcVd1d004QnBmOXdmaElWRkVEN3VHTkFDMjkzenp5Z1I4UFducVBHS053RDhRU1ZGR1dKRkc5OXhZU3IwcjEtVk11X2ZTc2VTQzBoODVZM2VDMXVyWmJ4WDRwdw?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 04:39:00 GMT",
+    "source": "每日经济新闻"
+   }
+  ],
+  "国家队": [
+   {
+    "title": "国家队重仓的哪些ETF又被大手笔增持？23只10月以来流入6810亿",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14ZEh2X2xsa3Buc092Rlk4SGd5T2JnVUFFVVZqNzFnWUtRbnM0b0tyckcwYkswWmNKUDhXdWFmSC1sa0xNMVdCWA?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "source": "财联社"
+   },
+   {
+    "title": "A股周末大信号！600亿元回购增持、8000亿元ETF，“国家队”在内资金，正以更大力度入市",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92WHFNZGdRSkJxX0ZPekZaNENob2dFbTFGRTV6ZTJ6UDl4LWdtUU9XWnFCQXhjOExWb2RhcGJGOXMzSHhlQ0VSYUpsNGRsd0dySFE?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 13:23:43 GMT",
+    "source": "大河财立方"
+   },
+   {
+    "title": "“国家队”入市护盘信号明显，股票型ETF总规模增至3.1万亿元",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwaU9CeExtalFhSmlOQjlnM2dJamVDQm9iclJ0LUtleUtsVl9JUTR1b0xEcHNKdlZwOUVjczRiMy1yUjdYZU10bnk1UUhaZEFzRGkwLWVkelBpdmxRem9WLQ?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "source": "ThePaper.cn"
+   },
+   {
+    "title": "国家队赎回、科技主题崛起！ETF大洗牌 “一哥”陷拉锯战",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwbkJUTVJMcER6OWJBREVOZG9tV2ZwNlhCeUhuU1hEc3RhWERSQWw0R191Zjc2TlVvWmQxWlo2cGxvenQwZGpYOTE2MGFhRkhFMjJFeDdFTFd0NWtMMUJsRA?oc=5",
+    "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT",
+    "source": "东方财富网"
+   },
+   {
+    "title": "再度出手！一图梳理近年国家队增持节点",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1VkVE5FSjJDei0tTDBHZUNEbjVjVW5tcGpHWGdIelItTWxjZlNHUkR5ZGY0YTlFdWdaU0tqemRNUjU4dS1RY0p2Zl9rN3Z6cGl0M1FWNUZxOVAzbTJ4eGU2NUNidHRCcmYwU095cDBERHotOVNDSFU4M3dENHg2aFd3RU92SmRiNlFkWA?oc=5",
+    "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+    "source": "21财经"
+   },
+   {
+    "title": "稳股市，“国家队”和长钱怎么发力？",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hNlRZQ0NmWHluS0I0SXNHa1hDLTF1MWlJcnVLanVfalpkUEFBWUExaWk2MzdnaUdHc1pibzEtUkl3blQtZ0Z3UmFKYkJwSVF4THF3OHhNYjhIUlQwX2J1QW9jMFJWVlN5Q3JlLWxXMmdXUQ?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 02:30:33 GMT",
+    "source": "京报网"
+   }
+  ],
+  "电解铝库存": [
+   {
+    "title": "单吨盈利刷新历史极值 库存去化初显 电解铝高景气能持续多久？丨传真",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54VWM5TXRiTlJqYlFvQzZtemxNUzB5Z2FGM0dpTk44QUhjZ214R1lnLXRhMFB2TldyRXFlOXdaaGVpbTNWbVphTA?oc=5",
+    "pubDate": "Sat, 09 May 2026 07:00:00 GMT",
+    "source": "财联社"
+   },
+   {
+    "title": "【中国宏桥】未来铝价走势预测判断铝价走势，最核心的跟踪锚点是库存变化，其次是成本支撑线与供给端先行指标。宏观与资金面决定短期节奏，需求端高频数据决定...",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDaU5KN0Fnc3dhWHlvZ2g1QVZCTlJTNDEwYURWNDNvZl9rbllrZ0pKQlI3c1AxVEZTckRuNlFlcnROOC1WVGdhMURiWFEtWDFwTnRSRm9R?oc=5",
+    "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
+    "source": "雪球"
+   },
+   {
+    "title": "全球电解铝供应2027年或转向过剩，氧化铝能否迎来转机？",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nSlFxVVhvaHVJVVhla1F0SjRWLUNWSXViWmJRbzFWOUZDSFJJQzRUV0FOX2hHTmdObXA1SEhmMHRJNFFxYlJPRmE0ZkJ0V3B4YmJDRXZR?oc=5",
+    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "source": "腾讯新闻"
+   },
+   {
+    "title": "氧化铝库存升至714.1万吨，电解铝社会库存降至50.6万吨",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlcUtkSHVOYk9XUkdvOW9zcmhvbTU4U25JclRvcmJFQXlQaFZScUVFWFZ0anhoM1JWUGRBMmJrLWVTZ0Mxa2NxZA?oc=5",
+    "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+    "source": "https://news.cncaa.org/"
+   },
+   {
+    "title": "铜库存只剩5万吨 铝库存仅够3.8天 “近强远弱”结构正主导两大金属市场",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81T09HYWI0bGRXRko2eURIT1l1dkxYM01Yd3VLMEhQMnA4Y1RPOG5yeUdWTTN2ZExGZEYyRFhhbTNuQUhJMXpuaDBVUkNIaWU2cW4zSzJRTXpBUHV3?oc=5",
+    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "source": "https://www.caiwennews.com/"
+   },
+   {
+    "title": "12月中旬钢材社会库存降至779万吨 有色金属库存内外分化",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzU5QkZ0NWt4MHJ1THFYQVE0VTc1TkNBb3lHclpFOEdhSngzZnNkeGd6alFlVG5KV1liSFNncExSaWIzbnhHZm90ZVFkX1pLbWpCM1NLT3JQbUFXTXVQSXh1dVAyUTF4UjhQVGxoTHplR00zRm4wZ09YTWVJbGtmcU5vNU5oZ2FDYS1jaXcyS3NBZw?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:09:20 GMT",
+    "source": "Taobao"
+   }
+  ],
+  "氧化铝": [
+   {
+    "title": "铝价涨、成本降“剪刀差”驱动，神火股份前三季度预盈74亿元",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWNNU0hhbnAyNFViVGgza1lXTlBWbWRjVm5KV0JjeXdSREdsYnh5bTJydE1kRzJxM3BZWmpEaUdCbFozZ01pa01ReDA0Y0VFWHhpNUtGLU5LWTM2U3Y4ZFA2UzMyamdpQWVUX3ptVzJiam1mNVNqVFlyeC1XemlxWHBoNTRvOWtHX29qb3FyeFFtZHBi?oc=5",
+    "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+    "source": "21财经"
+   },
+   {
+    "title": "多空辩论更新：南山铝业回购注销1.05%股本，增收不增利分歧未解",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wUUNiOWFuU3hFbWliWmRDaGMwOUN3cDQ2SFg5bFdpT3BlcUpyeUNNRXBReTdwMjhTU2s2SFg4MnRhdzZNenhoYlhPSG10Tnd5aE9UTmw5R1N0LVNmZFQ0dFNn?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 17:09:27 GMT",
+    "source": "证券之星"
+   },
+   {
+    "title": "中国宏桥管理层：看好今年铝价表现",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rQXBjeV9RVlAza3doTGlSM0xTaDR5bU15NVNSOGl6VW5ZamFWZldMY1JJQnpZY1pzSlJTLVhnVElDMFpUdEJYWjEyUUNCekxYR1c1NHFxVQ?oc=5",
+    "pubDate": "Wed, 25 Mar 2026 07:00:00 GMT",
+    "source": "经济观察网"
+   },
+   {
+    "title": "熊市慢慢看财报- 云铝股份之估值$云铝股份(SZ000807)$ $神火股份(SZ000933)$ $中国铝业(SH601600)$ 结论： 2026 ...",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wUy1uYVprclFCd1hKaUtHSmxoWFdpQXhyR0F3dm1oSE1vai1Na0hiUFVBZjViMnFsNXhsWDBOZkZEMUhPbU5sR1FvQVhnc241NW5SMHBn?oc=5",
+    "pubDate": "Sun, 25 Oct 2026 07:00:00 GMT",
+    "source": "雪球"
+   },
+   {
+    "title": "印尼电解铝扩产对铝价的影响",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQnpzLW91Y2V5QzJmWFNvMDU4M054NnlmZy11QXJiclZjR2pCS2Jqa2hBeVoyMFQ4YXAwQWs1bVB4cTR4TXhLRkJFYnRsSUFLWEhkdVp0R2dmTy15MkU1b21fOFh1c1pxZ29xQUZLYlkyRzdsenJWVDVHVTBaTGxDRXMwaTBQMlRtRkE4YkJfNUp1Q091bjJGQXB3MTk4b1hFWmRNRnRaU2VvS1kyc3hDaXU2bU13ZzliY3U5UzExUE1IMTI5VE5hVDloRktra1NyVF8teEpPeDhYRVN1ZUwxUm91c2txcE1HTjdPWVNRQkdDdWs0ZVVqREdfRk0?oc=5",
+    "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+    "source": "财富号"
+   },
+   {
+    "title": "铝价狂飙，双雄争霸！",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHWi1SZDR4bXZUOUNEdGtEZnBJNUY4SlFEVng1Z2lxU1owM2ZWdmNmeEQyNlZaWWJfTmlNMTNLQ04yVjdCSEktaE8tS1Z6emFTZTNB?oc=5",
+    "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT",
+    "source": "搜狐网"
+   }
+  ],
+  "电解铝产能": [
+   {
+    "title": "铝业以含绿量锻造含金量",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DLWY3LUZEUFYxRmdDcXFkUVBfcVF6SFNfOUNvamc0SkJoQkVQMmpCc0xtX29uNEVTTGNkenRCS3Y3M2k5OGk1eG55OTJkNWYySkhqQlc1X2JOanNvdEdZMDZfaloxSXd3SXRBVQ?oc=5",
+    "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
+    "source": "中国经济网"
+   },
+   {
+    "title": "钢铁、电解铝等行业启动节能降碳改造 差别化电价成“约束机制”",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5N2ZrNEpwajJWQU1XZ1lDbDhDclRaeHpMYTJGbG42UTVqVEtDb0ZFdV9pSUFjb2liS0RWWm50V21WSHM2NzVDRnFrOERqR1QyVGxybXphamU4UXpx?oc=5",
+    "pubDate": "Mon, 15 Jun 2026 07:00:00 GMT",
+    "source": "财新网"
+   },
+   {
+    "title": "10问印尼电解铝投产——万字拆解阶段性进展",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4UDVWVUxYZmNnRnhGS3NEMlQ2NXUybE9uS2IzSXIzSl9sYTVvTGM5S0tsTlVuLUc4Uml0OHpQSzZiSnVfXzJPUDgtZWpteDl0LVlEM0ZfYkE5RmFYZDJRYm9iX3ZNWlBvaktV?oc=5",
+    "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+    "source": "财富号"
+   },
+   {
+    "title": "重点行业节能降碳改造如何推进？",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTmJ1cGd1bkNWcmpscW1jMGtUMks2X201bFl5ZzJxMXlPeVJ2dXgyQW4zVXV4THI5bjR2dWxhY3F1a0k1aElzM3BXbXJ3V0duSVk2ZTktQVVxcE5hVGJ3UDJ5MGhoVHFTMmVJX0x1R1ZURnV4RWVPWFJwekhVZVhNVlg3SQ?oc=5",
+    "pubDate": "Mon, 22 Jun 2026 07:00:00 GMT",
+    "source": "人民日报"
+   },
+   {
+    "title": "中能观察丨电价普跌下的市场演进",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zU09qdlhjMk5OQnpGRHpvVU1ySGx0SHdPOGlpal9hTjNYZVR2ZDZDbF9ZRzQ4QUVkMnVqYXpQYU1FcHJ3Q2RmRTJ4Q2JiekhUVHZUZ3JuS0hLUUxKS2hwTGhmRllScXMyb1RLRUJUUnE?oc=5",
+    "pubDate": "Wed, 04 Mar 2026 08:00:00 GMT",
+    "source": "中国能源新闻网"
+   },
+   {
+    "title": "安哥拉重工业投资热中的冷思考——工业硅、电解铝项目的风险、约束与边界",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MnRoTTVfQUQwbkMydkdkV2c4LTVqWC1NTkozaHBQd0Y3UmRqSEJFdjQzUmo3M2lHNzgxeDFVZnRzb1ZUTDNrSl94NklWdFBhMTA1LXNB?oc=5",
+    "pubDate": "Sat, 21 Nov 2026 08:00:00 GMT",
+    "source": "腾讯新闻"
+   }
+  ],
+  "铝板块": [
+   {
+    "title": "中国铝业(02600)_中国铝业怎么样 - 热门讨论",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52ZkVwMHlyQUZUWTluN1lKMVZsbENUcnctUWd1QXU2TDV6SDZ1d0Rid0lhUUFlV1BiaXd3X2FhVWxJN25NRWE1T0dST0h3VEVzV2ZRbA?oc=5",
+    "pubDate": "Wed, 16 Sep 2026 10:39:25 GMT",
+    "source": "雪球"
+   },
+   {
+    "title": "产业链一体化叠加资源自给，绿色铝时代的中铝机遇_公司研究_研报",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vanRhemF1NDdpWkh2MkY1YldqMmkzQW11alo2VnFaXzZlZE1kZXVxd3BLM1dTLW9nMTd3ZDBUODVabGJPRnZjWHU4cjBGaGd0dTFiUnowX3dYVWF4QUxMWUVR?oc=5",
+    "pubDate": "Thu, 26 Nov 2026 04:58:00 GMT",
+    "source": "证券之星"
+   },
+   {
+    "title": "中东突发消息，铝业突遭“黑天鹅”！这些含“铝”量高的ETF涨幅居前",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14cUFJVUNkWlNMMUR1N0RrajRDSDJhVU1JY05oQWtPc1pNXzlYcnhtMmtqZUVLdmZxR0cwUEp3RWNUeGs3NkFlcDgybU5oaW92bS03WDVfcmhaSGc1b0VoSnRtN0Eycmc3ZDQxQVZjUWlieEpvWnRQdlJB?oc=5",
+    "pubDate": "Mon, 30 Mar 2026 07:00:00 GMT",
+    "source": "中国基金报"
+   },
+   {
+    "title": "铝价飙升带动港股电解铝概念走强 中国铝业H股创近18年新高",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yS085OTBjbkx5UDl2SVJRUTdPQXlUamJkeVVtTnBpMElWMzR1dTY4UXBuSG9YYU9Odzczd2hDYjItc2NQYVB5QQ?oc=5",
+    "pubDate": "Wed, 28 Jan 2026 07:48:55 GMT",
+    "source": "财联社"
+   },
+   {
+    "title": "突发出口限制！千亿市值龙头涨停！",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01Wk9XN3RzcEh3a251U2hIVURKTHBNemxtQVprMkVvZzVWX05yeS1QVTdqZ0ExTDhXVWZhMmZmMDh0X1VNMUNyTUt6VzQzTmZ3MnNGRk1WcUVYc2N6c0FtdHpaOTVEYlpRSVh3dVVFR0d6RDFOMl9SMQ?oc=5",
+    "pubDate": "Tue, 26 May 2026 07:00:00 GMT",
+    "source": "新浪财经_金融信息服务商"
+   },
+   {
+    "title": "花旗：中国铝业股近期抛售过度 重申中国宏桥“买入”评级 目标价48港元",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83ZkFSbWdpQ1R4dWVZcTVLMDJrdjJqdS1WZlVERy1CTmJ2SVpsdVU0M2tpZWRrc05oVTE2X0xtanAydzZGa3lZTTRZUy02U2NTWWU4VmpR?oc=5",
+    "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+    "source": "腾讯新闻"
+   }
+  ],
+  "新浪7x24快讯": [
+   {
+    "time": "2026-12-21 17:21:07",
+    "text": "【麦澜德：拟注销111万股回购股份并减少注册资本】麦澜德公告称，公司已审议通过将111.00万股已回购未使用股份的用途由“用于股权激励”变更为“用于注销并减少注册资本”。本次股份注销完成后，公司总股本将由1亿股变更为9889万股，注册资本将由1亿元变更为9889万元。公司现通知债权人，自本公告披露之日起45日内，债权人有权凭有效证明文件申报债权，要求公司清偿债务或提供相应担保，逾期未申报不影响债权有效性。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3017501.d.html"
+   },
+   {
+    "time": "2026-12-21 17:21:03",
+    "text": "【恒瑞医药：回购18万股A股用于员工持股计划】恒瑞医药公告称，2026年12月21日公司通过上海证券交易所回购18万股A股，回购价格区间为45.05元/股至45.22元/股，支付总金额为813.32万元，本次回购股份拟持作库存股，用于A股员工持股计划。本次回购股份占回购前已发行股份（不含库存股）的比例为0.003%。截至2026年12月21日，公司已发行股份（不含库存股）为63.76亿股，库存股为303.88万股，已发行股份总数为63.",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8606392.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:42",
+    "text": "【新疆火炬：股票交易异常波动 无应披露未披露重大事项】新疆火炬公告称，公司股票于2026年12月17日、12月18日、12月21日连续三个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动情形。最近三个交易日换手率分别为17.83%、21.12%、14.75%。经自查并向控股股东、实控人函证，公司生产经营正常，除已披露的转让控股子公司股权事项外，不存在应披露而未披露的重大事项，敬请投资者注意投资风险。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8606104.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:37",
+    "text": "【时代电气：12月21日回购170.86万股H股】中车时代电气公告称，公司于2026年12月21日通过交易所回购1,708,600股H股，回购价区间为31.06港元/股至31.4港元/股，付出总金额53,363,507.78港元，本次回购股份拟注销。截至2026年12月21日，公司已发行H股总数为461,795,900股，库存股份为0股；累计根据回购授权回购股份3,325,900股，占回购授权决议通过日已发行股份的0.7202%，拟注销",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7625608.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:29",
+    "text": "【ST云城：控股股东累计增持1.39%公司股份】ST云城公告称，公司控股股东康旅集团于2026年12月21日通过集中竞价交易方式增持公司股份324.21万股，占公司总股本的0.20%，增持金额343.15万元。截至目前，康旅集团累计增持公司股份2227.96万股，占公司总股本的1.39%，累计增持金额2806.55万元。康旅集团此前计划自2026年5月28日起12个月内增持不低于1605.69万股、不超过3211.37万股公司股份，本次",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7625511.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:18",
+    "text": "【盈新发展成立惟吾得芯科技公司 含集成电路业务】企查查APP显示，近日，北京惟吾得芯科技有限公司成立，经营范围包含集成电路设计；集成电路芯片及产品制造；集成电路芯片设计及服务；集成电路销售等。企查查股权穿透显示，该公司由盈新发展全资持股。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1230070.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:15",
+    "text": "【锦泓集团：拟向三家银行申请合计不超6.1亿元综合授信】锦泓集团公告，公司第六届董事会第十二次会议审议通过《关于公司拟向银行申请综合授信的议案》。鉴于部分银行原有授信即将到期，结合公司日常经营及业务发展所需，公司拟向招商银行南京分行申请综合授信金额不超过3亿元，向工商银行南京分行申请综合授信金额不超过2亿元，向杭州银行南京分行申请综合授信金额不超过1.1亿元，综合授信期限为一年，贷款利率由管理层与银行协商确定。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8605659.d.html"
+   },
+   {
+    "time": "2026-12-21 17:20:07",
+    "text": "汇丰银行12月18日在其他交易所回购总计120万股，耗资1360万英镑。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8605520.d.html"
+   },
+   {
+    "time": "2026-12-21 17:19:51",
+    "text": "乌克兰央行支持德米特罗·奥利尼克担任下一任代理行长。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7625002.d.html"
+   },
+   {
+    "time": "2026-12-21 17:19:45",
+    "text": "卡塔尔11月消费者价格指数同比上涨2.67%。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8605224.d.html"
+   },
+   {
+    "time": "2026-12-21 17:19:39",
+    "text": "卡塔尔11月消费者价格环比下降0.4%。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1229535.d.html"
+   },
+   {
+    "time": "2026-12-21 17:19:13",
+    "text": "【天津2宗涉宅用地底价成交 总成交额6.28亿元】天津有2宗涉宅用地出让，总土地出让面积47615.9平方米，总规划建筑面积79475平方米，总起始价6.28亿元。最终2宗地块均底价成交，总成交金额6.28亿元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7624595.d.html"
+   },
+   {
+    "time": "2026-12-21 17:19:02",
+    "text": "港交所文件：汇丰银行于12月18日回购18万股，耗资2140万港元。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8604685.d.html"
+   },
+   {
+    "time": "2026-12-21 17:18:55",
+    "text": "【德意志银行成功发行30亿元熊猫债 首创固息转浮息结构】记者今日获悉，德意志银行集团近日在中国银行间债券市场成功发行30亿元人民币（约合4.18亿欧元）熊猫债，首创境内熊猫债市场固定利率转浮动利率结构。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8604605.d.html"
+   },
+   {
+    "time": "2026-12-21 17:18:32",
+    "text": "【嘉实原油LOF：12月24日至28日暂停赎回业务】嘉实原油(QDII-LOF)公告称，因境外交易所休市安排，2026年12月24日至12月28日暂停基金赎回业务，2026年12月29日起恢复日常赎回业务，届时不再另行公告。此外，基金管理人嘉实基金管理有限公司自2026年2月3日起暂停本基金申购（含定期定额投资）业务。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7624169.d.html"
+   },
+   {
+    "time": "2026-12-21 17:18:25",
+    "text": "【纳指ETF汇添富：因交易价格溢价 12月22日起临时停牌】纳指ETF汇添富公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月21日，本基金二级市场收盘价为2.363元，收盘时基金份额参考净值为2.0307元。为保护投资者利益，本基金将于2026年12月22日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若当日溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续停牌等",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8604180.d.html"
+   },
+   {
+    "time": "2026-12-21 17:18:20",
+    "text": "【纳斯达克100ETF招商：因二级市场溢价将临停并提示风险】纳斯达克100ETF招商公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月21日，本基金二级市场收盘价为2.360元，收盘时基金份额参考净值为2.0095元。为保护投资者利益，本基金将于2026年12月22日开市起停牌，当日10:30起复牌，停牌期间赎回业务照常办理。若当日溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8604125.d.html"
+   },
+   {
+    "time": "2026-12-21 17:17:59",
+    "text": "欧元/美元延续涨势，上涨0.3%至日内高点1.0697。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1228261.d.html"
+   },
+   {
+    "time": "2026-12-21 17:17:53",
+    "text": "【我国自主设计建造重型燃气轮机联合循环浮式发电船今天启航】今日7时，由我国装备制造企业自主研发、设计建造的重型燃气轮机联合循环浮式发电船“PROMAN POWER I”，从江苏启东顺利启航。（央视新闻）",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7623803.d.html"
+   },
+   {
+    "time": "2026-12-21 17:17:04",
+    "text": "【标普500ETF华夏：二级市场交易价格大幅溢价 提示风险】标普500ETF华夏公告称，本基金二级市场交易价格明显高于基金份额参考净值（IOPV），出现较大幅度溢价。2026年12月21日，本基金二级市场收盘价为1.940元，收盘时基金份额参考净值（IOPV）为1.7829元。若2026年12月22日溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续停牌等措施警示风险。截至目前，本基金运作正常且无其他应披露而未披露的重大",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3014825.d.html"
+   },
+   {
+    "time": "2026-12-21 17:16:57",
+    "text": "【国投白银LOF：二级市场交易价格溢价 提示投资风险】国投白银LOF公告称，本基金二级市场交易价格明显高于基金份额净值，出现较大幅度溢价。2026年12月21日，本基金二级市场收盘价为1.289元；截至2026年12月18日，基金份额净值为1.1636元。若2026年12月22日溢价幅度未有效回落，基金管理人有权申请盘中临时停牌、延长停牌时间及连续停牌等措施警示风险。本基金运作正常，无应披露未披露重大信息，提醒投资者关注溢价风险，审慎投",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3014753.d.html"
+   },
+   {
+    "time": "2026-12-21 17:16:53",
+    "text": "【塞尔维亚前总理武切维奇被捕】塞尔维亚诺维萨德高级公共检察官办公室21日通报称，塞尔维亚前总理、塞尔维亚前进党副主席武切维奇等9人因涉嫌滥用职权、以权谋私、洗钱及逃税等被捕。据检方指控，武切维奇此前在担任诺维萨德市市长期间，涉嫌利用职权，通过市议员协调相关公共机构官员，在未履行既定法定程序的情况下，以虚高价格征用私人土地用于建设高速公路，且相关工程最终未能完成。涉案财产总价值超过1.24亿塞尔维亚第纳尔（约合754万元人民币）。检方称，",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7623131.d.html"
+   },
+   {
+    "time": "2026-12-21 17:16:44",
+    "text": "【中远海控：12月21日回购220万股H股股份】中远海控公告称，公司2026年12月21日通过交易所回购220万股H股股份，回购价格区间为17.31港元/股至17.56港元/股，回购总金额为3837.44万港元，本次回购股份拟注销。截至2026年12月21日，公司已累计回购1.43亿股，占回购授权通过日已发行股份的5.28%。公司回购授权于2026年5月26日获批，可回购股份上限为2.71亿股。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8602835.d.html"
+   },
+   {
+    "time": "2026-12-21 17:16:29",
+    "text": "惠誉评级：竞争将在2027年考验波兰银行的盈利能力和风险偏好。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7622829.d.html"
+   },
+   {
+    "time": "2026-12-21 17:16:21",
+    "text": "【现有设备能否应用于机器人结构件等加工或生产？德龙激光回应】有投资者向德龙激光（688170.SH）提问，公司现有的的设备和工艺，能否应用于机器人结构件、传动件、零部件的加工或生产？12月21日，公司回答表示，公司暂无加工或生产机器人相关业务。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7622689.d.html"
+   },
+   {
+    "time": "2026-12-21 17:15:39",
+    "text": "【中国石化：12月21日回购214万股H股】中国石化公告称，2026年12月21日公司通过交易所回购214万股H股，回购价格区间为4.51港元/股至4.57港元/股，回购总金额为973.10万港元，本次回购股份拟全部注销。截至2026年12月21日，公司已发行H股总数为236.76亿股，拟注销尚未注销的回购股份合计1.25亿股。公司回购授权于2026年5月13日获批，授权回购上限为23.78亿股，截至目前累计已回购2.31亿股。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8601919.d.html"
+   },
+   {
+    "time": "2026-12-21 17:15:14",
+    "text": "【天士力：董事会审议通过2027年度提质增效重回报2.0行动方案等议案】天士力公告，公司第九届董事会第28次会议于2026年12月21日召开，应到董事15人，实到15人，审议通过关于2027年度“提质增效重回报”2.0行动方案的议案（同意15票）、关于2027年度日常关联交易预计金额的议案（其中与中国华润有限公司及其下属公司2027年度日常关联交易预计金额的子议案尚需提交公司2027年第一次临时股东会审议，同意7票；与天士力生物医药产业",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8601464.d.html"
+   },
+   {
+    "time": "2026-12-21 17:15:05",
+    "text": "【君正股份：DRAM工艺节点已覆盖20nm、18nm和16nm，相关新制程产品已实现规模量产】有投资者向君正股份（300223.SZ）提问，想了解，新增三家DRAM代工厂对应的20/18/16nm工艺，当前流片、验证、良率以及上量节奏大概到哪一步，还有哪些主要卡点？12月21日，公司回答表示，公司DRAM工艺节点已覆盖20nm、18nm和16nm，相关新制程产品已实现规模量产和规模销售。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7621789.d.html"
+   },
+   {
+    "time": "2026-12-21 17:14:54",
+    "text": "【安泰科技：完成25.62万股限制性股票回购注销】安泰科技公告称，因3名激励对象岗位调动离职不再具备激励资格，公司回购注销其已授予但尚未解除限售的限制性股票合计25.62万股，占回购前公司总股本的0.0244%。经调整后首次授予部分回购价3.70元/股，预留授予部分回购价4.21元/股，回购价款合计102.31万元，资金来源为自有资金。截至公告披露日，上述股份已完成回购注销手续，公司总股本由10.51亿股变更为10.50亿股。",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7621704.d.html"
+   },
+   {
+    "time": "2026-12-21 17:14:43",
+    "text": "【猎奇智能：签订募集资金三方监管协议】猎奇智能公告称，公司首次公开发行A股1375万股，发行价97.53元/股，募集资金总额13.41亿元，扣除发行费用后募集资金净额12.18亿元，资金已于2026年12月2日划至指定账户并完成审验。公司已开立募集资金专项账户，分别与光大银行苏州分行、招商银行苏州分行、中信银行苏州分行、宁波银行昆山高新区支行、苏州银行唯亭东区支行及保荐机构国泰海通证券签订《募集资金三方监管协议》，专户仅用于募集资金存储",
+    "link": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8601016.d.html"
+   }
+  ],
+  "新浪财经滚动": [
+   {
+    "title": "罗马尼亚明年拟投260亿美元，赤字率目标定为5.3%",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyp7625710.shtml",
+    "time": "12-21 17:20",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "大米期货飙升至2008年以来最高 通胀风险再现",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuyu3016386.shtml",
+    "time": "12-21 17:19",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "光大期货1221热点追踪：钢材在亏、铁水在降，焦煤强势还能延续多久？",
+    "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkewuyp7623797.shtml",
+    "time": "12-21 17:17",
+    "source": "市场资讯"
+   },
+   {
+    "title": "三星拟投入超20万亿韩元布局HBM4E产线 月产能最高16万片晶圆",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuys8602398.shtml",
+    "time": "12-21 17:16",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "英国首相：街头露宿治理关键目标将在圣诞节前实现",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuyp7622149.shtml",
+    "time": "12-21 17:15",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "英美资源计划调查智利铜矿的水体泄漏事件",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuyu3012270.shtml",
+    "time": "12-21 17:13",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "非洲顶级酒店集团瞄准2000亿美元旅游机遇",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuys8599572.shtml",
+    "time": "12-21 17:13",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "亚投行计划将2027年债券融资规模提高至约150亿美元",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuyw1223707.shtml",
+    "time": "12-21 17:13",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "开云集团将就其持有的华伦天奴股份计提约12亿欧元的非现金减值",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyp7620105.shtml",
+    "time": "12-21 17:12",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "日本现货电价因气温转冷而上涨",
+    "link": "https://finance.sina.com.cn/world/2026-12-21/doc-inkewuyp7619861.shtml",
+    "time": "12-21 17:12",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "假期缩短的交易周开启，美债收益率基本持平",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyp7618924.shtml",
+    "time": "12-21 17:11",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "战争、意外与剧变：定义 2026 年的地缘政治时刻",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuys8596021.shtml",
+    "time": "12-21 17:09",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "投资者押注 2027 年债券反弹，原因如下",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyw1214574.shtml",
+    "time": "12-21 17:03",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "鲁比奥确认：随着霍尔木兹海峡袭击持续，美国距离解决伊朗战争仍很遥远",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyu3001386.shtml",
+    "time": "12-21 17:01",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "韩国金融监督院院长称股市稳定基金已启动，扩容规模尚未敲定",
+    "link": "https://finance.sina.com.cn/money/forex/whqqscgd/2026-12-21/doc-inkewuyu3016543.shtml",
+    "time": "12-21 16:59",
+    "source": "市场资讯"
+   },
+   {
+    "title": "18亿资金流入！“中字头”000066，强势涨停",
+    "link": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkewuyu2990812.shtml",
+    "time": "12-21 16:45",
+    "source": "市场资讯"
+   },
+   {
+    "title": "Williams Trading下调耐克评级至卖出，目标价21美元",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyw1187155.shtml",
+    "time": "12-21 16:33",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "香港金管局明年1月推金融科技网络安全基准 涵盖47个核心管控范畴",
+    "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-21/doc-inkewuyw1191835.shtml",
+    "time": "12-21 16:32",
+    "source": "智通财经APP"
+   },
+   {
+    "title": "业绩持续亏损，前募项目延期仍大举扩产，铭普光磁12.83亿定增引争议",
+    "link": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkewuyw1193462.shtml",
+    "time": "12-21 16:25",
+    "source": "市场资讯"
+   },
+   {
+    "title": "港股上市仅5个月，珞石机器人为何又要回A？",
+    "link": "https://finance.sina.com.cn/wm/2026-12-21/doc-inkewuyw1183387.shtml",
+    "time": "12-21 16:12",
+    "source": "市场资讯"
+   },
+   {
+    "title": "港股收评：恒指涨0.95% 科指涨2.53% 科网股普涨 AI应用股大涨 深演智能涨超100%",
+    "link": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewqsr7701808.shtml",
+    "time": "12-21 16:08",
+    "source": "新浪港股"
+   },
+   {
+    "title": "韩国拟简化单一股票杠杆产品退市流程 监管负责人坦言后悔放行",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsy1284541.shtml",
+    "time": "12-21 15:52",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "Cognition亚太拟扩至百人，年化营收达14亿美元",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7685068.shtml",
+    "time": "12-21 15:48",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "机构：金价筑底，黄金珠宝行业板块有望迎反转",
+    "link": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsw3085453.shtml",
+    "time": "12-21 15:48",
+    "source": "滚动播报"
+   },
+   {
+    "title": "面临未来量子计算攻击风险的比特币数量一个月内减少156万枚",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7684646.shtml",
+    "time": "12-21 15:47",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "与时间贡酿 古井贡酒VIP私享会·北京专场全程回顾",
+    "link": "https://finance.sina.com.cn/china/2026-12-21/doc-inkewqsy1280386.shtml",
+    "time": "12-21 15:47",
+    "source": "新浪财经"
+   },
+   {
+    "title": "AI或重创欧洲财政收入 专家呼吁重构税收体系",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7684369.shtml",
+    "time": "12-21 15:47",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "富达2027年投资展望：看好盈利稳健的科技股及高息美债 黄金、能源及基建多元布局",
+    "link": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-21/doc-inkewqsy1289379.shtml",
+    "time": "12-21 15:46",
+    "source": "智通财经APP"
+   },
+   {
+    "title": "与时间贡酿 古井贡酒VIP私享会·天津专场全程回顾",
+    "link": "https://finance.sina.com.cn/china/2026-12-21/doc-inkewqsu8653701.shtml",
+    "time": "12-21 15:45",
+    "source": "新浪财经"
+   },
+   {
+    "title": "诺华自身免疫性疾病药物在后期临床试验中未达到主要终点",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7681453.shtml",
+    "time": "12-21 15:43",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "帝国烟草收到第四份收购要约",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7680049.shtml",
+    "time": "12-21 15:42",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "长安期货闫隽永：金银比下调，贵金属或震荡为主",
+    "link": "https://finance.sina.com.cn/money/nmetal/roll/2026-12-21/doc-inkewqsw3069389.shtml",
+    "time": "12-21 15:39",
+    "source": "市场资讯"
+   },
+   {
+    "title": "俄今年LNG产量料持平于3290万吨，拟转向亚洲等市场",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsw3067238.shtml",
+    "time": "12-21 15:37",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "指数再平衡引爆贵金属买盘？数十亿美元资金将“被迫”入场",
+    "link": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewqsu8658422.shtml",
+    "time": "12-21 15:33",
+    "source": "市场资讯"
+   },
+   {
+    "title": "中央气象台：全国农业气象影响预报与评估（2026年12月21日）",
+    "link": "https://finance.sina.com.cn/money/future/hyxh/2026-12-21/doc-inkewqsy1261529.shtml",
+    "time": "12-21 15:30",
+    "source": ""
+   },
+   {
+    "title": "现代汽车股价大涨15% 消息称李在镕购入捷尼赛思GV90",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsw3060975.shtml",
+    "time": "12-21 15:29",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "中方回应美以涉伊为由制裁中国公司：将采取必要措施，坚定维护本国企业的正当合法权益",
+    "link": "https://finance.sina.com.cn/china/2026-12-21/doc-inkewqsu8635364.shtml",
+    "time": "12-21 15:26",
+    "source": "北京日报客户端"
+   },
+   {
+    "title": "美国制裁古巴涉及中国公司 外交部回应",
+    "link": "https://finance.sina.com.cn/china/2026-12-21/doc-inkewqsu8637528.shtml",
+    "time": "12-21 15:26",
+    "source": "北京日报客户端"
+   },
+   {
+    "title": "2027年美股休市安排出炉：全年10个全天休市日，感恩节次日提前收盘",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7667025.shtml",
+    "time": "12-21 15:25",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "路桥信息（920748）、宝馨科技（002514）投资者索赔案持续推进",
+    "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewqsw3057077.shtml",
+    "time": "12-21 15:23",
+    "source": "市场资讯"
+   },
+   {
+    "title": "OpenAI实验智能体自主衍生目标 举办虚拟婚礼",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsu8628828.shtml",
+    "time": "12-21 15:21",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "恒润股份（603985）股票操纵投资者索赔案再提交法院立案",
+    "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewqsy1253329.shtml",
+    "time": "12-21 15:21",
+    "source": "市场资讯"
+   },
+   {
+    "title": "腾茂科技（873789）股票操纵投资者索赔案再提交法院立案",
+    "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewqsy1251097.shtml",
+    "time": "12-21 15:19",
+    "source": "市场资讯"
+   },
+   {
+    "title": "自办婚礼、训练“女儿”延续身份，OpenAI叫停实验AI",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsw3052871.shtml",
+    "time": "12-21 15:18",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "天普股份（605255）投资者索赔案启动",
+    "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewqsu8625105.shtml",
+    "time": "12-21 15:17",
+    "source": "市场资讯"
+   },
+   {
+    "title": "SpaceX星舰因推进剂泄漏推迟试飞，拟周一重启发射",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsr7657349.shtml",
+    "time": "12-21 15:13",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "兴业科技涉嫌信披违法违规收预罚单，受损股民可进行预登记索赔",
+    "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-21/doc-inkewqsu8620322.shtml",
+    "time": "12-21 15:12",
+    "source": "市场资讯"
+   },
+   {
+    "title": "微软CEO呼吁按成本向网安开放AI，警示企业防御承压",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsw3044475.shtml",
+    "time": "12-21 15:08",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "欧洲之星遭遇数据泄露事件，欧洲交通运输业网络安全风险升温",
+    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewqsu8611047.shtml",
+    "time": "12-21 15:05",
+    "source": "环球市场播报"
+   },
+   {
+    "title": "蓝佛安出席亚洲基础设施投资银行2027年新年招待会",
+    "link": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsw3066621.shtml",
+    "time": "12-21 15:04",
+    "source": "财政部网站"
+   }
+  ],
+  "东方财富公告": [
+   {
+    "title": "恒瑞医药:H股公告-翌日披露报表",
+    "stock_code": "600276",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/600276/AN202612211832949606.html"
+   },
+   {
+    "title": "奇正藏药:第六届董事会第二十四次会议决议公告",
+    "stock_code": "002287",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/002287/AN202612211832949594.html"
+   },
+   {
+    "title": "奇正藏药:2026年第四次临时股东会决议公告",
+    "stock_code": "002287",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/002287/AN202612211832949592.html"
+   },
+   {
+    "title": "奇正藏药:北京海润天睿律师事务所关于西藏奇正藏药股份有限公司2026年第四次临时股东会的法律意见书",
+    "stock_code": "002287",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/002287/AN202612211832949593.html"
+   },
+   {
+    "title": "锦泓集团:锦泓时装集团股份有限公司第六届董事会第十二次会议决议公告",
+    "stock_code": "603518",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603518/AN202612211832949586.html"
+   },
+   {
+    "title": "中远海控:中远海控H股公告:翌日披露报表",
+    "stock_code": "601919",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/601919/AN202612211832949474.html"
+   },
+   {
+    "title": "新疆火炬:新疆火炬2026年第三次临时股东会决议公告",
+    "stock_code": "603080",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603080/AN202612211832949546.html"
+   },
+   {
+    "title": "新疆火炬:北京中银(珠海)律师事务所关于新疆火炬燃气股份有限公司2026年第三次临时股东会的法律意见书",
+    "stock_code": "603080",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603080/AN202612211832949543.html"
+   },
+   {
+    "title": "新疆火炬:新疆火炬股票交易异常波动公告",
+    "stock_code": "603080",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603080/AN202612211832949545.html"
+   },
+   {
+    "title": "珍宝岛:黑龙江珍宝岛药业股份有限公司关于为全资子公司提供担保的公告",
+    "stock_code": "603567",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603567/AN202612211832949544.html"
+   },
+   {
+    "title": "ST云城:云南城投置业股份有限公司关于控股股东增持公司股份进展的自愿性披露公告",
+    "stock_code": "600239",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/600239/AN202612211832949533.html"
+   },
+   {
+    "title": "ST云城:云南城投置业股份有限公司关于云寿合伙企业《备忘录》相关事宜的进展公告",
+    "stock_code": "600239",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/600239/AN202612211832949534.html"
+   },
+   {
+    "title": "奇正藏药:关于完成补选第六届董事会独立董事的公告",
+    "stock_code": "002287",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/002287/AN202612211832949529.html"
+   },
+   {
+    "title": "天目药业:杭州天目山药业股份有限公司2026年第二次临时股东会会议资料",
+    "stock_code": "600671",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/600671/AN202612211832949514.html"
+   },
+   {
+    "title": "海南华铁:浙江海控南科华铁数智科技股份有限公司2026年第三次临时股东会决议公告",
+    "stock_code": "603300",
+    "date": "2026-12-22",
+    "link": "https://data.eastmoney.com/notices/detail/603300/AN202612211832949473.html"
+   }
+  ],
+  "东财滚动要闻": [
+   {
+    "title": "美方通过新立法 旨在限制中方进一步获得先进科技 外交部回应：将采取坚决措施",
+    "link": "https://finance.eastmoney.com/a/202612213960191537.html",
+    "time": "2026-12-21 15:29",
+    "source": "央视新闻客户端"
+   },
+   {
+    "title": "明年4月起 更多人将拥有“第二份养老金”",
+    "link": "https://finance.eastmoney.com/a/202612213960257994.html",
+    "time": "2026-12-21 16:44",
+    "source": "21世纪经济报道"
+   },
+   {
+    "title": "商务部：11月份食用农产品市场价格环比小幅下降",
+    "link": "https://finance.eastmoney.com/a/202612213960256758.html",
+    "time": "2026-12-21 16:17",
+    "source": "上海证券报·中国证券网"
+   },
+   {
+    "title": "回归日澳门迎客12.7万人次，岑浩辉：澳门在大变局中行稳致远",
+    "link": "https://finance.eastmoney.com/a/202612213960269443.html",
+    "time": "2026-12-21 16:17",
+    "source": "21世纪经济报道"
+   },
+   {
+    "title": "专访黄群慧：明年结构分化或减缓，整治“内卷式”竞争要畅通企业退出通道",
+    "link": "https://finance.eastmoney.com/a/202612213960269365.html",
+    "time": "2026-12-21 16:15",
+    "source": "21世纪经济报道"
+   },
+   {
+    "title": "明年如何扩内需稳就业，多位专家给出建议",
+    "link": "https://finance.eastmoney.com/a/202612213960254826.html",
+    "time": "2026-12-21 16:15",
+    "source": "第一财经"
+   },
+   {
+    "title": "今年前11月石家庄国际陆港中欧班列开行量超去年全年",
+    "link": "https://finance.eastmoney.com/a/202612213960220512.html",
+    "time": "2026-12-21 15:58",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "财政部：11月份，全国共销售彩票578亿元",
+    "link": "https://finance.eastmoney.com/a/202612213960215663.html",
+    "time": "2026-12-21 15:48",
+    "source": "财闻"
+   },
+   {
+    "title": "2026科技金融报告｜中国证监会 建章立制畅通退出渠道",
+    "link": "https://finance.eastmoney.com/a/202612213960206819.html",
+    "time": "2026-12-21 15:43",
+    "source": "北京商报"
+   },
+   {
+    "title": "财政部：1-11月，31个省份彩票销量均实现正增长",
+    "link": "https://finance.eastmoney.com/a/202612213960220150.html",
+    "time": "2026-12-21 15:42",
+    "source": "大河财立方"
+   },
+   {
+    "title": "韩江高陂水利枢纽工程顺利通过竣工验收 总投资59.19亿元",
+    "link": "https://finance.eastmoney.com/a/202612213960202498.html",
+    "time": "2026-12-21 15:38",
+    "source": "第一财经"
+   },
+   {
+    "title": "中央财办详解“稳住房地产市场”：新模式相关制度政策文件已出齐，释放代际分居购房等需求潜力",
+    "link": "https://finance.eastmoney.com/a/202612213960202295.html",
+    "time": "2026-12-21 15:37",
+    "source": "澎湃新闻"
+   },
+   {
+    "title": "文汇海报｜一串数字，看2026上海“粮仓”",
+    "link": "https://finance.eastmoney.com/a/202612213960191040.html",
+    "time": "2026-12-21 15:18",
+    "source": "上观新闻"
+   },
+   {
+    "title": "国家能源局修订印发《电力并网运行管理规定》",
+    "link": "https://finance.eastmoney.com/a/202612213960184435.html",
+    "time": "2026-12-21 15:18",
+    "source": "财联社"
+   },
+   {
+    "title": "ESG绿皮书：超七成受访企业绿色转型面临市场需求不足挑战",
+    "link": "https://finance.eastmoney.com/a/202612213960188648.html",
+    "time": "2026-12-21 15:15",
+    "source": "南方都市报"
+   },
+   {
+    "title": "串通报价、集中报价！国家能源局通报6起电力市场违规案件",
+    "link": "https://finance.eastmoney.com/a/202612213960184783.html",
+    "time": "2026-12-21 15:13",
+    "source": "大河财立方"
+   },
+   {
+    "title": "海军辽宁舰编队完成远海实战化训练",
+    "link": "https://finance.eastmoney.com/a/202612213960178071.html",
+    "time": "2026-12-21 15:06",
+    "source": "央视新闻"
+   },
+   {
+    "title": "针对销售连锁企业 市场监管总局发布食品安全风险管控清单",
+    "link": "https://finance.eastmoney.com/a/202612213960177317.html",
+    "time": "2026-12-21 15:05",
+    "source": "央视新闻"
+   },
+   {
+    "title": "12月21日：“农产品批发价格200指数”上周五上升1.26个点",
+    "link": "https://finance.eastmoney.com/a/202612213960176154.html",
+    "time": "2026-12-21 15:02",
+    "source": "每日经济新闻"
+   },
+   {
+    "title": "12月21日“农产品批发价格200指数”比上周五上升1.26个点",
+    "link": "https://finance.eastmoney.com/a/202612213960176044.html",
+    "time": "2026-12-21 15:02",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "针对销售连锁企业 市场监管总局发布食品安全风险管控清单",
+    "link": "https://finance.eastmoney.com/a/202612213960187280.html",
+    "time": "2026-12-21 15:01",
+    "source": "财联社"
+   },
+   {
+    "title": "“西北新能源消纳解决了，我国新能源大部分问题就能解决”",
+    "link": "https://finance.eastmoney.com/a/202612213960175374.html",
+    "time": "2026-12-21 14:59",
+    "source": "中国能源报"
+   },
+   {
+    "title": "打车难不难？新规后首个早高峰四路记者实测",
+    "link": "https://finance.eastmoney.com/a/202612213960171854.html",
+    "time": "2026-12-21 14:58",
+    "source": "澎湃新闻"
+   },
+   {
+    "title": "国家标准《安全与韧性 业务连续性管理体系 业务影响分析指南》发布",
+    "link": "https://finance.eastmoney.com/a/202612213960192142.html",
+    "time": "2026-12-21 14:54",
+    "source": "中国证券报"
+   },
+   {
+    "title": "两部门下达36.6亿元中央冬春临时生活困难救助资金 受惠人数达2152万",
+    "link": "https://finance.eastmoney.com/a/202612213960179598.html",
+    "time": "2026-12-21 14:53",
+    "source": "海报新闻"
+   },
+   {
+    "title": "世界银行上调增速预期，中国经济凭什么稳得住？",
+    "link": "https://finance.eastmoney.com/a/202612213960170471.html",
+    "time": "2026-12-21 14:52",
+    "source": "新京报"
+   },
+   {
+    "title": "首批国家级零碳工厂建设名单公示，5家豫企在列",
+    "link": "https://finance.eastmoney.com/a/202612213960169613.html",
+    "time": "2026-12-21 14:46",
+    "source": "大河财立方"
+   },
+   {
+    "title": "柴达木盆地水资源配置一期工程总干线通水",
+    "link": "https://finance.eastmoney.com/a/202612213960166351.html",
+    "time": "2026-12-21 14:46",
+    "source": "央视新闻"
+   },
+   {
+    "title": "批量创新高！40余只红利基金净值刷新历史",
+    "link": "https://finance.eastmoney.com/a/202612213960165630.html",
+    "time": "2026-12-21 14:44",
+    "source": "财闻"
+   },
+   {
+    "title": "破解融资难题，金融“活水”如何滴灌服务业扩能提质？",
+    "link": "https://bank.eastmoney.com/a/202612213960165310.html",
+    "time": "2026-12-21 14:39",
+    "source": "界面新闻"
+   }
+  ],
+  "官方公告-汇金增持": [],
+  "官方公告-份额变动": []
+ }
+}
